@@ -74,7 +74,8 @@ ECO = "bass=g=3:f=110,acompressor=threshold=-24dB:ratio=3:attack=5:release=200:m
 
 def reusar(k, ln):
     """Tramo de una voz ya generada (p. ej. un Short): {"reusar": carpeta, "desde": i, "hasta": j, "eco": [[a, b], ...]}.
-    Las palabras a..b (índices de words.json de esa carpeta) llevan el eco de la voz de Dios. No gasta créditos."""
+    Las palabras a..b (índices de words.json de esa carpeta) llevan el eco de la voz de Dios. No gasta créditos.
+    Cada palabra conserva el hablante ("v") que tenía en esa voz, para que los subtítulos mantengan sus colores."""
     ww = json.load(open(os.path.join(ln["reusar"], "words.json")))["words"]
     a, b = ln["desde"], ln["hasta"]
     t0 = max(0.0, ww[a]["start"] - 0.06); t1 = ww[b]["end"] + 0.12
@@ -90,7 +91,7 @@ def reusar(k, ln):
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, "-af", f"atrim={t0:.3f}:{t1:.3f},asetpts=PTS-STARTPTS",
                         "-ar", "44100", "-ac", "1", seg], check=True)
     dentro = lambda i: any(x <= i <= y for x, y in ln.get("eco", []))
-    words = [{"text": ww[i]["text"], "start": ww[i]["start"] - t0, "end": ww[i]["end"] - t0, "v": "dios" if dentro(i) else ln.get("v", "narrador")}
+    words = [{"text": ww[i]["text"], "start": ww[i]["start"] - t0, "end": ww[i]["end"] - t0, "v": "dios" if dentro(i) else ww[i].get("v", ln.get("v", "narrador"))}
              for i in range(a, b + 1)]
     return seg, words
 
