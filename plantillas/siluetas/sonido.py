@@ -42,6 +42,9 @@ def fx(s):
     if s == 'rio': d = 4.4; t = T(d); return filt(R(d), [500, 3800], 'band') * (.6 + .25 * np.sin(TAU * 1.7 * t) + .15 * np.sin(TAU * 4.3 * t)) * np.minimum(1, t * 2) * np.minimum(1, (d - t)) * .5
     if s == 'brillo': d = 2.8; t = T(d); return sum(np.sin(TAU * nota(m) * t + m) * (.6 + .4 * np.sin(TAU * (3 + i) * t)) for i, m in enumerate((74, 78, 81, 86, 90))) * np.minimum(1, t * 3) * np.exp(-t * 1.1) * .32
     if s == 'coro': d = 4.2; t = T(d); y = sum(sg.sawtooth(TAU * nota(m) * (1 + e) * t + m) for m in (50, 57, 62, 66, 69) for e in (-.004, .0, .005)); return filt(y, 1500) * np.minimum(1, t * 5) * np.minimum(1, (d - t) / 2) * .16
+    if s == 'moneda': t = T(.7); b = rng.uniform(.9, 1.15); return sum(g * np.sin(TAU * f * b * t) * np.exp(-t * k) for f, g, k in [(2850, .3, 11), (4410, .26, 13), (6730, .16, 18), (9120, .08, 26)]) * np.minimum(1, t * 900)
+    if s == 'pezuna': t = T(.25); return np.sin(TAU * np.cumsum(60 + 70 * np.exp(-t * 40)) / SR) * np.exp(-t * 19) + filt(R(.25), 900) * np.exp(-t * 32) * .6
+    if s == 'papel': t = T(.55); return filt(R(.55), [1400, 8000], 'band') * np.exp(-((t - .2) / .13) ** 2) * (.55 + .45 * np.sin(TAU * 27 * t)) * .9
     raise SystemExit('Sonido desconocido: ' + s)
 TAU = 2 * np.pi
 FX = np.zeros((n, 2)); cache = {}

@@ -1,0 +1,15 @@
+{"modelo":"eleven_v4","grave":0.95,
+"voces":{"narrador":"t3eeeqhBjrUqcrPvDqUn","dios":"t3eeeqhBjrUqcrPvDqUn","judas":"ifgQptCyquMG1K4fdoT3","sacerdote":"57D8YIbQSuE3REDPO6Vm"},
+"lineas":[
+{"v":"narrador","t":"[dramatically] Judas no puso el precio. Ya estaba escrito… unos quinientos años antes.","pausa":0.3},
+{"v":"narrador","t":"[whispers] Judas va a los sacerdotes y les pregunta:","pausa":0.2},
+{"v":"judas","t":"[whispers] [nervous] ¿Qué me queréis dar, y yo os lo entregaré?","pausa":0.3},
+{"v":"narrador","t":"[dramatically] Y ellos le asignan treinta piezas de plata. ¿Por qué treinta? En la ley de Moisés, si un buey mataba a un siervo, su dueño cobraba treinta siclos de plata. [deep voice] Era el precio de un esclavo.","pausa":0.4},
+{"v":"narrador","t":"[softly] Pero siglos antes, el profeta Zacarías hace de pastor del pueblo. Pide su salario… y le pesan treinta piezas de plata. Entonces Dios dice:","pausa":0.3},
+{"v":"dios","t":"[deep voice] [sarcastic] ¡Hermoso precio con que me han apreciado!","efecto":"eco","pausa":0.4},
+{"v":"narrador","t":"[whispers] Léelo otra vez. Me han apreciado. [dramatically] El que habla… es Dios.","pausa":0.5},
+{"v":"narrador","t":"[softly] ¿Y dónde terminan esas monedas? Zacarías las echa en la casa de Jehová. Y Judas, cuando ve que Jesús es condenado, [dramatically] arroja las suyas en el templo. La misma cantidad. El mismo metal. El mismo lugar.","pausa":0.4},
+{"v":"narrador","t":"Los sacerdotes las recogen, y dicen:","pausa":0.2},
+{"v":"sacerdote","t":"[elderly voice] No es lícito echarlas en el tesoro… porque es precio de sangre.","pausa":0.4},
+{"v":"narrador","t":"[slowly] [deep voice] A él lo vendieron por plata. [softly] Pero a ti… no te rescataron con oro ni con plata, [dramatically] sino con la sangre preciosa de Cristo.","pausa":0.6}
+]}
