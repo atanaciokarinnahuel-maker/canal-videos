@@ -55,7 +55,7 @@ export function cuerpo(o = {}, h = .013) {
     const ang = Math.atan2(x - p.pel[0], z - p.pel[2]), baj = cl((p.pec[1] - y) / (p.pec[1] - piso + .01));
     const pl = Math.sin(ang * 8 + 1.6 * Math.sin(y * 3.1 + S) + S) * .55 + Math.sin(ang * 15 + 2.2 * Math.sin(y * 4.7 + S * 2)) * .3 + (ruido(x * 5 + S, y * 2.2, z * 5) - .5) * .8;
     let d; piel = 0; sash = 0;
-    if (p.falda === 'pano') {
+    const gr = p.gr ?? 1; if (p.falda === 'pano') {
       d = smin(cap(x, y, z * 1.15, p.pel, p.pec, .115, .15), cap(x, y, z, p.hD, p.hI, .06), .1);
       const cos = Math.sin((y - p.pec[1]) * 95) * .0024 * cl((z + .02) * 12) * cl(1 - Math.abs(y - p.pec[1] + .03) * 7); d += cos;
       for (const [r, q] of [[p.roI, p.pI], [p.roD, p.pD]]) d = smin(d, mn(cap(x, y, z, p.pel, r, .085, .058), cap(x, y, z, r, q, .056, .034)), .06);
@@ -63,13 +63,13 @@ export function cuerpo(o = {}, h = .013) {
     } else {
       d = smin(cap(x, y, z * 1.12, p.pel, p.pec, .165, .175), cap(x, y, z, p.hD, p.hI, .085), .13) + pl * .007;
       if (p.falda === 'pie') d = smin(d, cap(x, y, z, p.pel, base, .17, .27) * .92 + pl * (.008 + .024 * baj), .1);
-      else { for (const [r, q] of [[p.roI, p.pI], [p.roD, p.pD]]) d = smin(d, smin(cap(x, y, z, p.pel, r, .15, .125), cap(x, y, z, r, q, .12, .1), .08) + pl * .012, .11);
+      else { for (const [r, q] of [[p.roI, p.pI], [p.roD, p.pD]]) d = smin(d, smin(cap(x, y, z, p.pel, r, .15 * gr, .125 * gr), cap(x, y, z, r, q, .12 * gr, .1 * gr), .08) + pl * .012, .11);
         const m = [(p.roI[0] + p.roD[0]) / 2, (p.roI[1] + p.roD[1]) / 2, (p.roI[2] + p.roD[2]) / 2], q = [(p.pI[0] + p.pD[0]) / 2, (p.pI[1] + p.pD[1]) / 2, (p.pI[2] + p.pD[2]) / 2]; d = smin(d, cap(x, y, z, p.pel, m, .13, .12) + pl * .012, .1); d = smin(d, cap(x, y, z, m, q, .12, .13) + pl * .016, .1); }
       for (const [a, c, m, u] of [[p.hI, p.cI, p.mI, dI], [p.hD, p.cD, p.mD, dD]]) {      // mangas anchas y manos
         const pm = Math.sin((x * u[2] - z * u[0] + y * .6) * 60 + S) * .007 + Math.sin((x * u[0] + y * u[1] + z * u[2]) * 46 + 2.4 * Math.sin((x + y) * 13 + S)) * .0022 + (ruido(x * 9, y * 9, z * 9 + S) - .5) * .014;
         d = smin(d, cap(x, y, z, a, c, .076, .068) + pm, .07); if (p.sinD && c === p.cD) continue; const L = H(...resta(m, c)), hh = cl(((x - c[0]) * u[0] + (y - c[1]) * u[1] + (z - c[2]) * u[2]) / L);
-        d = smin(d, cap(x, y - .03 * hh * hh * -1, z, c, suma(m, u, -.03), .06, .08) + pm * 1.2, .02);
-        const ma = mano(x, y, z, m, u, m === p.mI ? 1 : -1, m === p.mI ? p.cierraI ?? .25 : p.cierraD ?? .25); if (ma < d) { d = ma; piel = 1; } }
+        d = smin(d, cap(x, y - .03 * hh * hh * -1, z, c, suma(m, u, -(p.mang ?? .03)), .06, p.mang ? .07 : .08) + pm * 1.2, .02);
+        let ma = mano(x, y, z, m, u, m === p.mI ? 1 : -1, m === p.mI ? p.cierraI ?? .25 : p.cierraD ?? .25); if (p.mang) ma = smin(ma, cap(x, y, z, c, suma(m, u, .01), .04, .029), .015); if (ma < d) { d = ma; piel = 1; } }
       if (p.manto) { d += Math.sin(((x - p.pec[0]) * .55 - (y - p.pec[1])) * 62 + z * 9 + 1.5 * Math.sin(x * 14 + S)) * .0045 * cl((y - p.pel[1]) * 5); const n = uni([.75, 1, .0]), w = (x - p.pec[0]) * n[0] + (y - p.pec[1] + .02) * n[1], b = Math.exp(-w * w * 90); if (b > .42 || (p.manto === 2 && w > 0 && x * n[0] > -.3)) sash = 1; d -= b * .02 * (.8 + .5 * Math.sin(w * 130 + x * 12)); }
       if (p.cinto !== 0 && p.falda === 'pie') { const w = y - p.pel[1] - .1; d -= Math.exp(-w * w * 3200) * .014; d += Math.exp(-(w - .05) * (w - .05) * 900) * .008; }
     }

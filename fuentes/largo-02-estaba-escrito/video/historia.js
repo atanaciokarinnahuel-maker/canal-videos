@@ -4,14 +4,14 @@ export function guion() {
   const M = { golgota: A.golgota, david: A.camaraDavid, ...B }; for (const n of Object.keys(M)) if (typeof M[n] === 'function') escena(n, M[n]);
   const REF = [], ROT = [], G = 'golgota', D = 'david', k = [0, 3.95, 0];
   const e = (f, v = 1) => en(f, v) - .1, f = (q, v = 1) => en(q, v, true);
-  const P = (t, es, cam, o = {}) => plano(typeof t === 'string' ? e(t) : t, es, { cam, fov: 34, ...o, texto: (s, u, t) => { o.texto?.(s, u, t); for (const [a, b, x] of REF) if (t >= a && t < b) refe(x, sua(a, a + .4, t) * (1 - sua(b - .25, b, t))); for (const [a, b, x, y, z, q] of ROT) if (t >= a && t < b) rotulo(x, y, z, sua(a, a + .55, t) * (1 - sua(b - .3, b, t)), '#ffe7bd', q); } });
+  const P = (t, es, cam, o = {}) => plano(typeof t === 'string' ? e(t) : t, es, { cam, fov: 34, ...o, texto: (s, u, t) => { o.texto?.(s, u, t); for (const [a, b, x] of REF) if (t >= a && t < b) refe(x, sua(a, a + .4, t) * (1 - sua(b - .25, b, t))); for (const [a, b, x, y, z, q] of ROT) if (t >= a && t < b) rotulo(x, y, z, sua(a, a + .55, t) * (1 - sua(b - .3, b, t)), q?.osc ? '#3a2110' : '#ffe7bd', q?.osc ? { ...q, som: 'rgba(255,238,205,.9)' } : q); } });
   const ref = (a, b, x) => REF.push([a, b, x]), rot = (a, b, x, y, z, q) => ROT.push([a, b, x, y, z, q]), I = { al: 'left', x: 150 }, De = { al: 'right', x: 1770 }, esc = (a, b) => t => cl((t - a) / (b - a)), sube = (a, d = 1.2) => t => sua(a, a + d, t);
   // 1 · El salmo de la cruz
   const w1 = esc(e('Dios mio Dios'), f('desamparado'));
   P(0, G, [[-5.2, 1.5, 11], [0, 3.1, 0], [-3.6, 1.7, 9.4], [0, 3.2, 0]], { tras: k });
   P('unos mil', D, [[2.7, 1.75, 2.9], [0, .95, .3], [2, 1.55, 2.6], [0, .95, .3]]); rot(e('unos mil') + .2, e('Y empezo'), 'MIL AÑOS', 270, 112, I); rot(e('unos mil') + .5, e('Y empezo'), 'ANTES', 390, 112, I);
   P('Y empezo', D, [[-2.3, 1.25, 1.75], [.05, 1, .3], [-1.95, 1.2, 1.55], [.05, 1, .3]], { fov: 30 });
-  P('Dios mio Dios', D, [[.12, 1.42, .47], [0, .77, .74], [0, 1.32, .5], [0, .77, .73]], { sinMano: 1, escribe: w1 }); ref(e('Dios mio Dios'), e('Es el Salmo'), 'SALMO 22:1');
+  P('Dios mio Dios', D, [[.1, 1.44, .36], [0, .77, .63], [0, 1.36, .4], [0, .77, .64]], { sinMano: 1, escribe: w1 }); ref(e('Dios mio Dios'), e('Es el Salmo'), 'SALMO 22:1');
   P('por que me has', D, [[-1.75, 1, .95], [.08, 1.12, .2], [-1.5, .98, .9], [.08, 1.16, .18]], { fov: 30, escribe: w1, alza: t => .85 * sube(e('por que me has'), 1.5)(t) });
   P('Es el Salmo', D, [[-2.6, 2.2, 3.5], [.1, 1.05, 0], [-3.3, 1.8, 2.9], [.1, 1.1, 0]], { fov: 38, escribe: () => 1 }); rot(e('Es el Salmo') + .2, e('Siglos despues ese'), 'SALMO 22', 270, 120, De);
   P('Siglos despues ese', G, [[.6, 1.9, 10.6], [0, 2.4, 0], [.2, 3.6, 7.6], [0, 3.6, 0]], { tras: k, fov: 36, niega: () => .3 });
@@ -22,25 +22,25 @@ export function guion() {
   P('Se encomendo', G, [[-.5, 3, 4.9], [.1, 3.6, 0], [-.35, 3.1, 4.3], [.05, 3.75, 0]], { tras: k });
   P('Frente a la', G, [[-3.2, 2.7, 1.0], [-.6, 2.4, 5.0], [-2.7, 2.7, .7], [-.4, 2.5, 5.0]], { tras: [.8, 3.4, 7], fov: 36, niega: () => 1 });
   P('Y los principales', G, [[.2, 2.6, 2.3], [1.75, 2.75, 3.9], [.5, 2.65, 2.5], [1.75, 2.85, 3.9]], { tras: [3.4, 3.4, 5.6], fov: 32, niega: () => .5 });
-  P('Confio en Dios', G, [[2.9, 2.4, 6.3], [.5, 3.2, 0], [2.5, 2.4, 5.8], [.4, 3.4, 0]], { tras: k, niega: () => .5 }); ref(e('Confio en Dios'), e('Casi las mismas'), 'MATEO 27:43');
+  P('Confio en Dios', G, [[3.3, 2.7, 4.6], [.3, 3.3, 0], [2.9, 2.7, 4.2], [.2, 3.45, 0]], { tras: k, solos: 1 }); ref(e('Confio en Dios'), e('Casi las mismas'), 'MATEO 27:43');
   P('Casi las mismas', D, [[2.2, 1.5, 2.1], [0, 1.0, .3], [1.9, 1.4, 1.8], [0, 1.02, .3]], { fov: 32, escribe: () => 1 });
   P('Se reian', G, [[-2, 1.9, 9.6], [0, 3, 0], [-1.2, 2.2, 8.6], [0, 3.3, 0]], { tras: k, niega: () => 1 });
   P('Horadaron', G, [[2.0, 3.3, 2.1], [.62, 3.95, 0], [1.7, 3.3, 1.8], [.62, 4.0, 0]], { tras: [.35, 3.7, 0], fov: 30, solos: 1 }); ref(e('Horadaron'), e('Al pie de'), 'SALMO 22:16-18');
   P('Repartieron entre', G, [[-1.7, 2.9, 5.0], [0, 2.2, 1.6], [-1.3, 2.8, 4.7], [0, 2.3, 1.6]], { tras: [.1, 3.8, 0], ropa: 1, solos: 1 });
   P('Al pie de', G, [[2.4, 2.4, 5.6], [0, 2.7, .8], [1.9, 2.4, 5.2], [0, 2.8, .8]], { tras: k, ropa: 1, solos: 1, fov: 36 }); ref(e('Al pie de'), e('Repartir y'), 'JUAN 19:23-24');
-  P('Pero la tunica', G, [[.5, 3.2, 3.7], [0, 1.85, 2.3], [.3, 2.9, 3.5], [0, 1.85, 2.3]], { ropa: 1, solos: 1, tras: [-2, 4, -4], fov: 36 });
+  P('Pero la tunica', G, [[.7, 3.7, 4.4], [0, 1.9, 2.2], [.5, 3.4, 4.1], [0, 1.9, 2.2]], { ropa: 1, solos: 1, tras: [-2, 4, -4], fov: 36 });
   P('Repartir y', G, [[-2.6, 2.1, 3.6], [.2, 2.3, 1.7], [-2.2, 2.1, 3.4], [.2, 2.4, 1.6]], { ropa: 1, solos: 1, tras: [1.5, 3.4, 0] });
   P('Tal como', G, [[0, 2.2, 7.4], [0, 3.2, 0], [0, 2.4, 6.6], [0, 3.5, 0]], { tras: k, solos: 1 });
   // 2 · La virgen y el niño
   const w2 = esc(e('He aqui que la'), f('Emanuel'));
   P('Casi tres siglos', 'isaias', [[2.9, 1.9, 3.1], [0, 1, .2], [2.3, 1.7, 2.7], [0, 1, .3]]); rot(e('Casi tres siglos') + .4, e('El Señor mismo'), 'ISAÍAS', 290, 124, I);
   P('El Señor mismo', 'isaias', [[-1.9, 1.05, 1.1], [.08, 1.1, .2], [-1.65, 1.02, 1], [.08, 1.14, .2]], { fov: 30, alza: t => .7 * sube(e('El Señor mismo'))(t) }); ref(e('El Señor mismo'), e('Dios con nosotros'), 'ISAÍAS 7:14');
-  P('He aqui que la', 'isaias', [[.12, 1.42, .47], [0, .77, .74], [0, 1.32, .5], [0, .77, .73]], { sinMano: 1, escribe: w2 });
+  P('He aqui que la', 'isaias', [[.1, 1.44, .36], [0, .77, .63], [0, 1.36, .4], [0, .77, .64]], { sinMano: 1, escribe: w2 });
   P('y llamara su', 'isaias', [[-2.6, 1.7, 2.6], [.1, 1.05, .2], [-2.2, 1.5, 2.3], [.1, 1.08, .2]], { escribe: () => 1 });
   const an = e('un angel visita');
   P('Dios con nosotros', 'nazaret', [[-2.7, 1.8, 4.9], [0, 1, 1.8], [-2.4, 1.6, 4.6], [0, 1, 1.9]], { angel: () => 0 });
   P('un angel visita', 'nazaret', [[-2.0, 1.35, 4.5], [.35, 1.2, 2.2], [-1.75, 1.3, 4.2], [.4, 1.25, 2.2]], { angel: sube(an, 1.4) });
-  P('Se llama Maria', 'nazaret', [[1.7, 1.5, 3.9], [-.5, .95, 1.9], [1.35, 1.35, 3.6], [-.5, .98, 1.9]], { fov: 28 });
+  P('Se llama Maria', 'nazaret', [[-.05, 1.35, 4.3], [-.55, 1.0, 1.9], [-.1, 1.3, 4.0], [-.55, 1.02, 1.9]], { fov: 28 });
   P('Y Mateo', 'nazaret', [[-1.6, .8, 1.0], [.6, 1.3, 2.4], [-1.8, .9, .9], [.6, 1.35, 2.4]], { fov: 38 }); ref(e('Y Mateo'), e('Y quien era'), 'MATEO 1:22');
   P('Y quien era', 'belen', [[2.6, 2.2, 7.6], [-.6, 1.3, 0], [1.8, 1.9, 6.6], [-.8, 1.2, 0]]);
   P('Porque un niño', 'belen', [[-3.0, 1.5, 3.3], [-1.1, .9, 0], [-2.7, 1.4, 2.9], [-1.1, .9, 0]]); ref(e('Porque un niño'), e('Un niño', 2), 'ISAÍAS 9:6');
@@ -51,31 +51,31 @@ export function guion() {
   // 3 · Belén
   P('Y donde iba', 'viaje', [[3.6, 1.6, 7.2], [0, 1.5, 0], [3.0, 1.5, 6.4], [0, 1.5, 0]], { tras: [-1.4, 2.7, -8], desde: 1 });
   P('El profeta Miqueas', 'miqueas', [[2.8, 1.8, 2.9], [0, .98, .3], [2.2, 1.6, 2.5], [0, 1, .3]]); rot(e('El profeta Miqueas') + .3, e('Pero tu Belen'), 'MIQUEAS', 290, 124, I);
-  P('Pero tu Belen', 'miqueas', [[.12, 1.42, .47], [0, .77, .74], [0, 1.32, .5], [0, .77, .73]], { sinMano: 1, escribe: esc(e('Pero tu Belen'), f('Belen Efrata')) }); ref(e('Pero tu Belen'), e('Habia un problema'), 'MIQUEAS 5:2');
+  P('Pero tu Belen', 'miqueas', [[.1, 1.44, .36], [0, .77, .63], [0, 1.36, .4], [0, .77, .64]], { sinMano: 1, escribe: esc(e('Pero tu Belen'), f('Belen Efrata')) }); ref(e('Pero tu Belen'), e('Habia un problema'), 'MIQUEAS 5:2');
   P('pequeña para', 'miqueas', [[-1.9, 1.05, 1.15], [.08, 1.1, .2], [-1.6, 1.02, 1], [.08, 1.13, .2]], { fov: 30, escribe: () => 1, alza: () => .5 });
   P('de ti me', 'belen', [[5.6, 2.6, 6.2], [2.2, 1.4, -4], [4.6, 2.4, 5.4], [1.6, 1.4, -4]], { fov: 40 });
   P('Habia un problema', 'viaje', [[-2.8, 1.2, 4.4], [0, 1.25, 1], [-2.5, 1.2, 3.4], [0, 1.25, 0]], { tras: [1.6, 2.6, -5], desde: .4 }); ref(e('Entonces el emperador'), e('Augusto no'), 'LUCAS 2:1-7');
   P('a varios dias', 'viaje', [[1.5, 1.0, -4.4], [0, 1.2, .4], [1.3, 1.0, -4.8], [0, 1.25, -.6]], { tras: [-2.6, 3, 9], desde: 0 });
   P('Entonces el emperador', 'roma', [[2.7, 1.8, 2.9], [0, 1, .2], [2.1, 1.6, 2.5], [0, 1, .3]]);
-  P('ordena un censo', 'roma', [[.12, 1.42, .47], [0, .77, .74], [0, 1.32, .5], [0, .77, .73]], { sinMano: 1, escribe: t => .35 + .65 * esc(e('ordena un censo'), e('y Jose tiene'))(t) });
+  P('ordena un censo', 'roma', [[.1, 1.44, .36], [0, .77, .63], [0, 1.36, .4], [0, .77, .64]], { sinMano: 1, escribe: t => .35 + .65 * esc(e('ordena un censo'), e('y Jose tiene'))(t) });
   P('y Jose tiene', 'viaje', [[.3, .7, 6.2], [0, 1.4, 0], [.2, .8, 5.4], [0, 1.5, -1]], { tras: [.2, 2.5, -6], desde: 0 });
   P(e('a Belen', 1), 'belen', [[6.6, 2.2, 3.2], [5, 1.3, -8], [5.8, 2.1, 2.4], [4.6, 1.3, -8]], { fov: 40 });
-  P('Augusto no', 'roma', [[-2.2, 1.2, -.5], [.1, 1.0, .5], [-2.0, 1.15, -.35], [.1, 1.0, .5]], { fov: 32, escribe: () => .3 });
-  P('Pero firmo', 'roma', [[.5, 1.3, 1.6], [-.05, .8, .6], [.4, 1.25, 1.45], [-.05, .8, .6]], { fov: 30, escribe: esc(e('Pero firmo') - 2, f('orden')) });
+  P('Augusto no', 'roma', [[2.3, 1.5, 2.1], [0, 1, .3], [2.0, 1.4, 1.8], [0, 1.02, .3]], { fov: 32, escribe: () => .3 });
+  P('Pero firmo', 'roma', [[-1.9, 1.05, 1.15], [.08, 1.1, .2], [-1.6, 1.02, 1.05], [.08, 1.13, .2]], { fov: 30, escribe: esc(e('Pero firmo') - 2, f('orden')) });
   P('y Jesus nacio', 'belen', [[-1.1, 1.5, 4.2], [-1.15, .9, 0], [-1.1, 1.25, 3.0], [-1.15, .85, 0]]);
   // 4 · El rey en un burro
   P('Unos quinientos', 'zacarias', [[2.8, 1.8, 2.9], [0, .98, .3], [2.0, 1.5, 2.5], [0, 1, .3]]); rot(e('Unos quinientos') + .4, e('Alegrate mucho'), 'ZACARÍAS', 290, 124, I);
   P('Alegrate mucho', 'zacarias', [[-1.9, 1.0, 1.1], [.08, 1.12, .2], [-1.6, 1, 1], [.08, 1.16, .2]], { fov: 30, alza: () => .75 }); ref(e('Alegrate mucho'), e('No en un'), 'ZACARÍAS 9:9');
   P('he aqui tu rey', 'entrada', [[.5, 4.6, 11], [0, 2.3, -4], [.3, 4.0, 9.8], [0, 2.3, -4]], { z0: 4.5, calma: 1, fov: 38 });
-  P('humilde y', 'entrada', [[-1.3, 1.2, 4.6], [0, 1.25, .8], [-1.1, 1.3, 3.9], [0, 1.35, 0]], { z0: 1.6, calma: 1 });
-  P('No en un', 'entrada', [[1.0, .7, -2.0], [.05, 1.0, .9], [.95, .75, -2.4], [.05, 1.05, .2]], { z0: 1.4, calma: 1, fov: 30 });
+  P('humilde y', 'entrada', [[-.35, 2.2, 5.0], [0, 1.45, .6], [-.3, 2.1, 4.3], [0, 1.5, -.2]], { z0: 1.6, calma: 1 });
+  P('No en un', 'entrada', [[1.0, 1.0, -2.2], [.05, 1.32, .9], [.95, 1.0, -2.7], [.05, 1.36, .2]], { z0: 1.4, calma: 1, fov: 30 });
   P('Asi entra', 'entrada', [[-.7, 1.9, 6.0], [0, 1.9, -3], [-.5, 2.1, 4.6], [0, 2.2, -5]], { z0: 2.2 }); ref(e('Asi entra'), e('Dias despues'), 'MATEO 21:7-9');
   P('Hosanna', 'entrada', [[.2, 1.5, -2.2], [-1.2, 1.7, .4], [.3, 1.5, -1.9], [-1.3, 1.8, .6]], { z0: 3.6, fov: 42 });
   P('Dias despues', 'juicio', [[-2.4, 3.3, 6.4], [0, 1.4, -2.5], [-1.6, 2.9, 5.4], [0, 1.4, -2.6]], { fov: 36 });
   P(e('Crucificale'), 'juicio', [[.9, 1.6, -1.6], [-.3, 1.5, 1.6], [.7, 1.65, -1.2], [-.3, 1.55, 1.8]], { fov: 44, grita: () => 1 });
   // 5 · Treinta piezas
   P('Zacarias escribio', 'zacarias', [[-2.4, 1.5, 2.2], [.1, 1, .3], [-2.1, 1.4, 1.9], [.1, 1, .3]]); const w5 = e('treinta piezas de'); ref(w5, e('Judas cobro'), 'ZACARÍAS 11:12-13');
-  P(w5, 'zacarias', [[.12, 1.42, .47], [0, .77, .74], [0, 1.32, .5], [0, .77, .73]], { sinMano: 1, escribe: esc(w5, f('de plata', 1)) });
+  P(w5, 'zacarias', [[.1, 1.44, .36], [0, .77, .63], [0, 1.36, .4], [0, .77, .64]], { sinMano: 1, escribe: esc(w5, f('de plata', 1)) });
   const jc = e('Judas cobro'); P(jc, 'templo', [[.05, 1.5, 1.5], [0, .02, 0], [0, 1.25, 1.25], [0, .02, .02]], { sinJudas: 1, fov: 42, fila: t => esc(jc + .1, f('de plata', 2) - .2)(t) * 30.5 }); ref(jc, e('Y el profeta vio'), 'MATEO 26:15');
   P('Y el profeta vio', 'zacarias', [[-1.75, 1, .95], [.08, 1.12, .2], [-1.5, .98, .9], [.08, 1.16, .18]], { fov: 30, escribe: () => 1, alza: () => .6 });
   P('al templo', 'templo', [[-2.6, 1.9, 5.4], [.2, 1.5, -2], [-2.1, 1.8, 4.7], [.2, 1.5, -2]], { fov: 38 });
@@ -84,9 +84,9 @@ export function guion() {
   // 6 · Daniel
   const ga = e('algo que nadie'); P('En Babilonia', 'daniel', [[-2.9, 1.9, 3.1], [.3, 1.1, 0], [-2.5, 1.7, 2.8], [.5, 1.1, 0]], { angel: sube(ga, 1.3), fov: 36 }); rot(e('En Babilonia') + .3, ga, 'DANIEL', 290, 124, De);
   P('Se quitara', 'daniel', [[-1.7, 1.25, 1.6], [.7, 1.35, -.1], [-1.5, 1.25, 1.5], [.8, 1.4, -.1]], { angel: () => 1, escribe: esc(e('Se quitara'), f('por si')) }); ref(e('Se quitara'), e('Roma destruyo'), 'DANIEL 9:26');
-  P('mas no por', 'daniel', [[.12, 1.42, .47], [0, .77, .74], [0, 1.32, .5], [0, .77, .73]], { angel: () => 1, sinMano: 1, escribe: esc(e('Se quitara'), f('por si')) });
+  P('mas no por', 'daniel', [[.1, 1.44, .36], [0, .77, .63], [0, 1.36, .4], [0, .77, .64]], { angel: () => 1, sinMano: 1, escribe: esc(e('Se quitara'), f('por si')) });
   P(e('No por algo'), G, [[-2.6, 2.2, 6.6], [0, 3.3, 0], [-2, 2.3, 5.8], [0, 3.5, 0]], { tras: k, solos: 1 });
-  P('Y agrego', 'daniel', [[2.4, 1.6, 2.2], [.3, 1.1, .2], [2.1, 1.5, 2.0], [.3, 1.1, .2]], { angel: () => 1, escribe: () => 1 });
+  P('Y agrego', 'daniel', [[2.3, 1.55, 2.3], [-.3, 1.0, .5], [2.0, 1.45, 2.1], [-.3, 1.02, .5]], { angel: () => 1, escribe: () => 1 });
   P('la ciudad y', 'arde', [[-3.4, 2.6, 6.4], [0, 3.3, -9], [-2.6, 2.8, 5.0], [0, 3.6, -9]], { fov: 38 });
   P('Roma destruyo', 'arde', [[2.8, 2.6, 1.6], [.2, 4.6, -10], [2.2, 3.0, .4], [.2, 5, -10]], { fov: 42 }); rot(e('en el año'), e('El Mesias tenia'), 'AÑO 70', 300, 150, I);
   P('El Mesias tenia', 'daniel', [[-1.8, 1.0, 1.0], [.1, 1.12, .2], [-1.6, 1, .95], [.1, 1.15, .2]], { fov: 30, angel: () => .6, escribe: () => 1, alza: () => .5 });
@@ -97,10 +97,10 @@ export function guion() {
   P('Sabe lo que', 'huerto', [[2.2, 1.0, 2.0], [0, .75, -.2], [1.9, .95, 1.7], [0, .75, -.2]]);
   P('Padre si quieres', 'huerto', [[-1.9, 1.3, 1.7], [0, .8, -.3], [-1.5, 1.2, 1.4], [0, .8, -.3]], { fov: 32 });
   P('pero no se haga', 'huerto', [[1.2, .6, 3.4], [0, 1.1, -.6], [1.0, .6, 2.9], [0, 1.2, -.6]], { fov: 36, tras: [.6, 2.6, -8] });
-  const go = e('Y era su'); P(go, 'huerto', [[1.35, .75, -.25], [.03, .55, -.45], [1.2, .7, -.3], [.03, .5, -.47]], { gota: go + .5, fov: 30, baja: () => .3 });
+  const go = e('Y era su'); P(go, 'huerto', [[2.3, .95, 1.5], [.05, .75, -.45], [1.95, .85, 1.2], [.05, .7, -.45]], { gota: go + .5, fov: 30, baja: () => .3 });
   P('Todavia nadie', 'huerto', [[-2.4, 1.6, 3.6], [0, .8, -.4], [-2.8, 1.8, 4.3], [0, .9, -.6]]);
   P('Lo arrestan', 'huerto', [[-.9, 1.5, 3.8], [0, 1.2, -5], [-.7, 1.4, 3.3], [0, 1.2, -4]], { tropa: 2, fov: 38 });
-  P('Le ponen una', 'juicio', [[.75, 2.35, -.6], [0, 1.95, -2.7], [.55, 2.2, -.95], [0, 2.02, -2.7]], { sinGente: 1, fov: 26, acabado: { ex: .72 } }); ref(e('Le ponen una'), e('Isaias lo habia'), 'MATEO 27:12-14, 29');
+  P('Le ponen una', 'juicio', [[.75, 2.45, -4.5], [0, 2.0, -2.7], [.5, 2.35, -4.05], [0, 2.02, -2.7]], { sinGente: 1, fov: 28 }); ref(e('Le ponen una'), e('Isaias lo habia'), 'MATEO 27:12-14, 29');
   P('Lo acusan', 'juicio', [[2.2, 1.7, .1], [.2, 1.6, -2.6], [1.9, 1.65, -.2], [.1, 1.6, -2.6]], { sinGente: 1, fov: 38 });
   P('y el no responde', 'juicio', [[-.5, 1.7, -5.0], [0, 1.75, -2.4], [-.35, 1.8, -4.6], [0, 1.75, -2.2]], { fov: 38, grita: () => .8 });
   P('Isaias lo habia', 'siervo', [[2.6, 1.7, 2.8], [0, 1, .3], [2.1, 1.5, 2.4], [0, 1, .3]]);
@@ -108,10 +108,10 @@ export function guion() {
   P('como cordero fue', 'abel', [[1.7, .7, 2.2], [.1, .5, .5], [1.45, .65, 1.9], [.1, .5, .5]], { fov: 30, tras: [-1.4, 1.6, -4] });
   P(e('como cordero', 2), 'juicio', [[-1.5, 1.9, .4], [0, 1.6, -2.7], [-1.2, 1.85, .0], [0, 1.65, -2.7]], { sinGente: 1, acabado: { ex: .85 } });
   P('El de Abel', 'abel', [[2.4, 1.3, 3.6], [-.3, .8, -.2], [2.1, 1.2, 3.3], [-.3, .8, -.2]], { tras: [-2.6, 2, -5] });
-  P('El de la', 'pascua', [[1.5, 1.4, 3.6], [.05, 1.25, -.8], [1.25, 1.35, 3.2], [.05, 1.3, -.8]]);
+  P('El de la', 'pascua', [[1.7, 1.2, 4.0], [.15, .95, -.6], [1.45, 1.15, 3.6], [.15, 1.0, -.6]]);
   P('Todos apuntaban', G, [[2.2, 1.9, 7.6], [0, 3.1, 0], [1.5, 2.1, 6.6], [0, 3.4, 0]], { tras: k, solos: 1 });
   P('Pero si era', G, [[-.95, 2.5, 2.7], [0, 3.8, 0], [-.7, 2.4, 2.4], [0, 3.95, 0]], { tras: [.05, 4.1, 0], solos: 1, fov: 36 });
-  const w7 = esc(e('Mas el herido'), f('rebeliones')); P('Mas el herido', 'siervo', [[.12, 1.42, .47], [0, .77, .74], [0, 1.32, .5], [0, .77, .73]], { sinMano: 1, escribe: w7 }); ref(e('Mas el herido'), e('Nuestras rebeliones', 2), 'ISAÍAS 53:5');
+  const w7 = esc(e('Mas el herido'), f('rebeliones')); P('Mas el herido', 'siervo', [[.1, 1.44, .36], [0, .77, .63], [0, 1.36, .4], [0, .77, .64]], { sinMano: 1, escribe: w7 }); ref(e('Mas el herido'), e('Nuestras rebeliones', 2), 'ISAÍAS 53:5');
   P('molido por', G, [[1.4, 2.6, 3.2], [.05, 3.7, 0], [1.1, 2.6, 2.8], [.05, 3.8, 0]], { tras: [-.1, 4, 0], solos: 1 });
   P('el castigo de', G, [[-3.4, 2.0, 8.0], [0, 3, 0], [-2.6, 2.2, 7.0], [0, 3.2, 0]], { tras: k, solos: 1 });
   P('y por su llaga', G, [[2.1, 3.3, 2.2], [.6, 3.9, 0], [1.85, 3.3, 2], [.55, 3.95, 0]], { tras: [.3, 3.7, 0], solos: 1, fov: 30 });
@@ -127,10 +127,10 @@ export function guion() {
   P('Acuerdate de', G, [[-4.5, 3.6, 1.1], [-1.6, 3.75, -.35], [-4.3, 3.65, .9], [-1.4, 3.8, -.35]], { tras: [.1, 4, 0], ladron: 1, solos: 1, fov: 36 });
   P('De cierto te', G, [[1.7, 2.7, 3.0], [-.5, 3.7, -.1], [1.4, 2.7, 2.8], [-.6, 3.8, -.1]], { tras: [-.5, 4.0, -.4], ladron: 1, solos: 1, acabado: { fr: .6 }, alza: () => .1 });
   // 8 · Consumado es
-  const bl = e('De rojo'), nv = f('la nieve', 1); P('Por eso Dios', 'tela', [[-1.9, 1.5, 4.3], [0, 1.9, 0], [-1.6, 1.6, 4], [0, 1.9, 0]]);
+  const bl = e('De rojo'), nv = f('la nieve', 1); P('Por eso Dios', 'tela', [[-1.9, 1.5, 4.6], [0, 1.6, 0], [-1.6, 1.6, 4.3], [0, 1.6, 0]]);
   P('Si vuestros', 'tela', [[.4, 1.2, 3.1], [.1, 1.9, 0], [.1, 1.4, 2.8], [0, 1.9, 0]], { fov: 40 }); ref(e('Si vuestros'), bl, 'ISAÍAS 1:18');
-  P('como la nieve', 'tela', [[.5, 1.9, 4.5], [0, 1.9, 0], [0, 1.9, 4.3], [0, 1.9, 0]], { fov: 38, blanco: esc(e('como la nieve'), f('emblanquecidos') + .4) });
-  P(bl, 'tela', [[1.8, 2.3, 3.6], [0, 1.9, 0], [1.4, 2.1, 3.5], [0, 1.9, 0]], { fov: 38, blanco: esc(bl + .9, e('Eso se compro') - .3) });
+  P('como la nieve', 'tela', [[.5, 1.7, 5.0], [0, 1.45, 0], [0, 1.7, 4.8], [0, 1.45, 0]], { fov: 38, blanco: esc(e('como la nieve'), f('emblanquecidos') - .2) });
+  P(bl, 'tela', [[1.6, 1.9, 4.9], [0, 1.45, 0], [1.2, 1.8, 4.7], [0, 1.45, 0]], { fov: 38, blanco: esc(bl + 1.2, e('Eso se compro') - .9) });
   P('Eso se compro', G, [[2.8, 1.8, 7.8], [0, 3.1, 0], [2, 2, 6.8], [0, 3.3, 0]], { tras: k, solos: 1 });
   P('Consumado es', G, [[.0, 2.4, 3.2], [0, 3.85, 0], [0, 2.3, 2.6], [0, 4.0, 0]], { tras: [0, 4.05, 0], solos: 1, fov: 38, alza: t => .35 * sube(e('Consumado es'), .8)(t) * (1 - sua(f('Consumado es') + .1, f('Consumado es') + 1, t)), acabado: { fr: .6 } }); ref(e('Consumado es'), e('La obra'), 'JUAN 19:30');
   P('La obra', G, [[-.6, 1.8, 8.4], [0, 3, 0], [-1, 1.7, 9.6], [0, 3, 0]], { tras: k, solos: 1 }); ref(e('Al caer la'), e('Sabes que'), 'JUAN 19:31-33');
@@ -140,7 +140,7 @@ export function guion() {
   P('Sabes que', 'pascua', [[-1.3, .8, 3.0], [.3, .8, -.5], [-1.0, .8, 2.7], [.35, .8, -.5]]); ref(e('Sabes que'), e('En cambio'), 'ÉXODO 12:46');
   P('Que no le', 'pascua', [[.1, .6, 2.4], [.6, .5, .5], [.2, .58, 2.1], [.6, .5, .5]], { fov: 30 });
   P('En cambio', G, [[-1.7, 2.5, 3.9], [.5, 3.0, .7], [-1.5, 2.5, 3.6], [.5, 3.05, .7]], { tras: [1.4, 3.9, -1], solos: 1, lanza: 1 }); ref(e('En cambio'), e('Zacarias ya'), 'JUAN 19:34');
-  P('y sale sangre', G, [[2.7, 2.4, 3.2], [.3, 3.4, .1], [2.5, 2.4, 3.0], [.25, 3.45, .1]], { tras: [-.5, 3.9, 0], solos: 1, lanza: 1 });
+  P('y sale sangre', G, [[-1.5, 2.6, 3.0], [.15, 3.35, .2], [-1.3, 2.6, 2.7], [.12, 3.4, .2]], { tras: [-.5, 3.9, 0], solos: 1, lanza: 1 });
   P('Zacarias ya', 'zacarias', [[-2.3, 1.25, 1.75], [.05, 1, .3], [-1.95, 1.2, 1.55], [.05, 1, .3]], { fov: 30 });
   P('Miraran a', G, [[0, 2.0, 5.6], [0, 3.4, 0], [0, 2.3, 4.0], [0, 3.8, 0]], { tras: k, solos: 1, acabado: { fr: .6 } }); ref(e('Miraran a'), e('Un hombre rico'), 'ZACARÍAS 12:10');
   P('Lee otra', 'zacarias', [[1.9, 1.3, 1.9], [0, 1, .4], [1.6, 1.2, 1.7], [0, 1, .4]], { fov: 30, escribe: () => 0 });
@@ -155,7 +155,7 @@ export function guion() {
   P('Cuando haya', 'siervo', [[-1.9, 1.05, 1.1], [.08, 1.1, .2], [-1.65, 1.02, 1], [.08, 1.14, .2]], { fov: 30, escribe: () => 1, alza: () => .7 }); ref(e('Cuando haya'), e('Como va a'), 'ISAÍAS 53:10');
   P('Como va a', 'entierro', [[-1.4, .7, 3.6], [0, 1, 0], [-1.0, .75, 3.0], [0, 1, 0]]);
   P('Solo hay una', 'entierro', [[0, 1.2, 4.4], [0, 1, 0], [0, 1.1, 3.0], [0, .95, 0]], { fov: 34, luz: t => .5 * sube(e('Solo hay una') + 1, 2)(t), abre: t => .1 * sube(e('Solo hay una') + 1, 2)(t) });
-  P('Como estuvo', 'mar', [[5.6, 1.0, 6.2], [-.6, 0, -1], [4.6, .5, 5.6], [.4, 0, 0]], { fov: 40 }); ref(e('Como estuvo'), e('Muy de mañana'), 'MATEO 12:40');
+  P('Como estuvo', 'mar', [[8.2, 1.6, 4.6], [-.4, -.2, -1.6], [7.2, 1.2, 4.2], [.2, -.1, -.8]], { fov: 40 }); ref(e('Como estuvo'), e('Muy de mañana'), 'MATEO 12:40');
   P('asi estara', 'entierro', [[2.4, 1.8, 5.6], [0, 1.2, 0], [1.8, 1.6, 4.6], [0, 1.1, 0]]);
   P('Muy de mañana', 'resucita', [[-3.0, 2.0, 8.4], [.2, 1.3, 0], [-2.4, 1.8, 7.4], [.2, 1.3, 0]], { mujeres: 1, entra: .6, luz: () => .25 }); ref(e('Muy de mañana'), e('Ese mismo dia'), 'MATEO 28:1-6');
   P('La piedra no', 'resucita', [[-1.6, 1.4, 4.0], [.5, 1, -.2], [-1.3, 1.3, 3.4], [.5, 1, -.2]], { luz: () => .8 });
@@ -169,28 +169,28 @@ export function guion() {
   P('les explica', D, [[2.2, 1.5, 2.1], [0, 1, .3], [1.9, 1.4, 1.8], [0, 1.02, .3]], { fov: 32, escribe: () => 1 });
   P('decian del', 'emaus', [[3.8, 2.1, 7.4], [0, 1.2, -1], [3.6, 2.2, 7.2], [0, 1.2, -2]], { tras: [-1.4, 2.8, -10], desde: -1 });
   P('Se sientan', 'partir', [[1.3, 1.75, -1.9], [-.1, .95, .7], [1.1, 1.65, -1.7], [-.1, .95, .7]], { fov: 40 }); ref(e('Se sientan'), e('Y se dicen'), 'LUCAS 24:30-31');
-  const pn = e('El parte'); P(pn, 'partir', [[.35, 1.32, 1.35], [0, 1.02, .5], [.25, 1.27, 1.15], [0, 1.03, .5]], { fov: 30, parte: sube(pn + .9, .5) });
+  const pn = e('El parte'); P(pn, 'partir', [[.32, 1.36, 1.5], [0, .97, .5], [.24, 1.3, 1.3], [0, .97, .5]], { fov: 30, parte: sube(pn + .9, .5) });
   P('y en ese', 'partir', [[.5, 1.55, -1.3], [-.75, 1.0, .95], [.4, 1.5, -1.2], [-.75, 1.02, .95]], { fov: 34, parte: () => 1, gloria: sube(e('y en ese'), 1) });
-  P('Era Jesus', 'partir', [[0, 1.75, -2.4], [0, 1.1, .6], [0, 1.6, -2.0], [0, 1.1, .6]], { fov: 40, parte: () => 1, gloria: () => 1.2 });
-  P('No ardia', 'partir', [[-.4, 1.45, -.5], [.95, 1.02, .95], [-.3, 1.42, -.4], [.95, 1.04, .95]], { fov: 32, parte: () => 1, gloria: () => .8 }); ref(e('No ardia'), e('Esa noche se'), 'LUCAS 24:32');
+  P('Era Jesus', 'partir', [[0, 1.75, -2.4], [0, 1.1, .6], [0, 1.6, -2.0], [0, 1.1, .6]], { fov: 40, parte: () => 1, gloria: () => 1.2, ido: e('Y se dicen') });
+  P('No ardia', 'partir', [[-.4, 1.45, -.5], [.95, 1.02, .95], [-.3, 1.42, -.4], [.95, 1.04, .95]], { fov: 32, parte: () => 1, gloria: () => .5, ido: 1 }); ref(e('No ardia'), e('Esa noche se'), 'LUCAS 24:32');
   P('mientras nos', 'emaus', [[1.8, 1.1, 3.6], [.1, 1.4, .6], [1.6, 1.1, 2.6], [.1, 1.4, -.6]], { tras: [-1.4, 2.4, -7] });
   P('Esa noche se', 'aposento', [[-.9, 2.3, -2.6], [.1, 1.2, .9], [-.7, 2.1, -2.2], [.1, 1.2, .9]], { fov: 42 }); ref(e('Esa noche se'), e('La ley', 3), 'LUCAS 24:36-44');
   P('les muestra sus', 'aposento', [[.2, 1.65, 1.35], [.38, 1.2, .3], [.3, 1.55, 1.2], [.42, 1.2, .35]], { fov: 34 });
   P('y les dice', 'aposento', [[1.3, 1.7, -2.0], [-.6, 1.3, .6], [1.1, 1.65, -1.8], [-.6, 1.3, .6]], { fov: 40 });
   P('Que era necesario', 'aposento', [[-.35, 1.75, -1.5], [.3, 1.35, 1.2], [-.3, 1.7, -1.25], [.3, 1.35, 1.2]], { fov: 44 });
   P('en la ley', D, [[-1.75, 1, .95], [.08, 1.12, .2], [-1.5, .98, .9], [.08, 1.16, .18]], { fov: 30, escribe: () => 1, alza: () => .3 });
-  P(e('La ley', 3), 'pascua', [[1.9, 1.2, 3.6], [0, 1.2, -.8], [1.7, 1.2, 3.4], [0, 1.2, -.8]]);
+  P(e('La ley', 3), 'pascua', [[1.9, 1.2, 4.1], [.1, .95, -.6], [1.75, 1.2, 3.9], [.1, .95, -.6]]);
   P(e('Los profetas', 3), 'isaias', [[2.4, 1.6, 2.4], [0, 1, .3], [2.2, 1.5, 2.2], [0, 1, .3]], { escribe: () => 1 });
   P(e('Los salmos', 2), D, [[-2.6, 2, 3.2], [.1, 1.05, 0], [-2.8, 1.9, 3], [.1, 1.05, 0]], { escribe: () => 1 });
-  const es = en('Estaba escrito', 1) > 400 ? 1 : 2; P(e('Estaba escrito', es), 'resucita', [[-.3, 1.4, 5.2], [0, 1.1, -.4], [-.2, 1.3, 4.2], [0, 1.05, -.6]], { luz: () => 1.1 }); rot(e('Estaba escrito', es) + .1, e('Pero faltaba'), 'ESTABA ESCRITO', 330, 150);
-  P('Pero faltaba', 'aposento', [[2.3, 1.7, 3.4], [.4, 1.2, 1.0], [2.0, 1.6, 3.0], [.4, 1.25, 1.0]], { tomas: 1, fov: 32, acabado: { ex: .9 } }); ref(e('Pero faltaba'), e('Las manos que'), 'JUAN 20:24-27');
+  const es = en('Estaba escrito', 1) > 400 ? 1 : 2; P(e('Estaba escrito', es), 'resucita', [[-.3, 1.4, 5.2], [0, 1.1, -.4], [-.2, 1.3, 4.2], [0, 1.05, -.6]], { luz: () => 1.1 }); rot(e('Estaba escrito', es) + .1, e('Pero faltaba'), 'ESTABA ESCRITO', 250, 150, { osc: 1 });
+  P('Pero faltaba', 'aposento', [[-.9, 2.3, -2.6], [.1, 1.2, .9], [-.8, 2.2, -2.35], [.1, 1.2, .9]], { fov: 42 }); P('no veia la', 'aposento', [[.2, 1.65, 1.35], [.38, 1.2, .3], [.3, 1.55, 1.2], [.42, 1.2, .35]], { fov: 34 }); ref(e('Pero faltaba'), e('Las manos que'), 'JUAN 20:24-27');
   P('Ocho dias', 'aposento', [[-1.2, 1.9, -2.3], [.3, 1.2, 1], [-1.0, 1.8, -2.0], [.3, 1.2, 1]], { tomas: 1, fov: 40 });
-  P('Pon aqui', 'aposento', [[-.55, 1.65, 1.55], [.42, 1.22, .55], [-.4, 1.55, 1.4], [.42, 1.22, .55]], { tomas: 1, fov: 32 });
+  P('Pon aqui', 'aposento', [[-1.15, 1.65, -.55], [.4, 1.15, .95], [-1.0, 1.6, -.45], [.4, 1.15, .95]], { tomas: 1, fov: 32 });
   P('y no seas', 'aposento', [[-.55, 1.8, -.75], [.35, 1.4, 1.15], [-.5, 1.75, -.65], [.35, 1.45, 1.15]], { tomas: 1, fov: 38 });
-  P('Las manos que', 'aposento', [[-.1, 1.6, 1.2], [-.45, 1.22, .42], [-.15, 1.52, 1.05], [-.45, 1.22, .44]], { tomas: 1, fov: 30 });
+  P('Las manos que', G, [[-2.0, 3.3, 2.1], [-.62, 3.95, 0], [-1.7, 3.3, 1.8], [-.62, 4.0, 0]], { tras: [-.35, 3.7, 0], fov: 30, solos: 1 });
   P('Y Tomas solo', D, [[2.2, 1.5, 2.1], [0, 1, .3], [1.9, 1.4, 1.8], [0, 1.02, .3]], { fov: 32, escribe: () => 1 });
   P('Señor mio', 'aposento', [[-1.0, 1.7, -1.7], [.15, .95, 1.1], [-.85, 1.6, -1.4], [.15, .95, 1.1]], { tomas: 2, fov: 38 }); ref(e('Señor mio'), e('Despues aparecio'), 'JUAN 20:28');
-  P('Despues aparecio', 'quinientos', [[2.5, 4.2, 12], [0, 1.7, -4], [1.4, 5.0, 14], [0, 1.7, -4]], { fov: 36, entra: .3 }); ref(e('Despues aparecio'), e('Y ahora te'), '1 CORINTIOS 15:6'); rot(en('quinientos', 2) - .2, e('Y cuando Pablo'), '+500 TESTIGOS', 260, 120);
+  P('Despues aparecio', 'quinientos', [[2.5, 4.2, 12], [0, 1.7, -4], [1.4, 5.0, 14], [0, 1.7, -4]], { fov: 36, entra: .3 }); ref(e('Despues aparecio'), e('Y ahora te'), '1 CORINTIOS 15:6'); rot(en('quinientos', 2) - .2, e('Y cuando Pablo'), '+500 TESTIGOS', 760, 130);
   P('Y cuando Pablo', 'quinientos', [[1.3, 4.3, -9.0], [0, 2.2, 1], [1.0, 4.5, -9.6], [0, 2.2, 1]], { fov: 42, tras: [-3, 5, 14] });
   P('Habia testigos', 'quinientos', [[-5.2, 2.4, 3.2], [0, 2.0, -3], [-4.2, 2.6, 2.6], [0, 2.2, -4]], { fov: 38 });
   // 11 · Invitación
@@ -203,7 +203,7 @@ export function guion() {
   P('Por eso murio', G, [[-2.4, 1.9, 7.8], [0, 3.1, 0], [-1.6, 2.1, 6.8], [0, 3.4, 0]], { tras: k, solos: 1, entra: .3 });
   P('Cristo padecio', G, [[.9, 2.4, 3.2], [.05, 3.75, 0], [.6, 2.35, 2.7], [.03, 3.95, 0]], { tras: [0, 4.1, 0], solos: 1, fov: 36, acabado: { fr: .5 } }); ref(e('Cristo padecio'), e('El Cordero que'), '1 PEDRO 3:18');
   P('para llevarnos', 'alba', [[1.7, 1.9, 7.6], [0, 2.7, 0], [1.2, 2.0, 6.6], [0, 2.9, 0]], { quien: 'pie', tras: [0, 2.9, -4] });
-  P('El justo', G, [[0, 2.0, 6.4], [0, 3.3, 0], [0, 2.2, 5.2], [0, 3.6, 0]], { tras: k, solos: 1 }); rot(en('El justo', 1) - .05, en('por los injustos', 2) - .05, 'EL JUSTO', 330, 140, I); rot(en('por los injustos', 2) - .05, e('El Cordero que'), 'POR LOS INJUSTOS', 330, 120, I);
+  P('El justo', G, [[0, 2.0, 6.4], [0, 3.3, 0], [0, 2.2, 5.2], [0, 3.6, 0]], { tras: k, solos: 1 }); rot(en('El justo', 1) - .05, en('por los injustos', 2) - .05, 'EL JUSTO', 236, 120, I); rot(en('por los injustos', 2) - .05, e('El Cordero que'), 'POR LOS INJUSTOS', 236, 104, { ...De, osc: 1 });
   P('El Cordero que', 'abel', [[1.9, .8, 2.6], [.1, .55, .4], [1.6, .75, 2.2], [.1, .55, .4]], { fov: 30, tras: [-1.4, 1.6, -4] });
   P('es Cristo Jesus', G, [[1.6, 1.8, 6.8], [0, 3.1, 0], [1.1, 2, 5.8], [0, 3.5, 0]], { tras: k, solos: 1 });
   P('El tomo tu', G, [[0, 2.4, 3.6], [0, 3.75, 0], [0, 2.35, 3.0], [0, 3.9, 0]], { tras: [0, 4, 0], solos: 1, acabado: { fr: .55 } });
@@ -213,7 +213,7 @@ export function guion() {
   P('si confesares', 'alba', [[-1.6, 2.4, 1.2], [.1, 2.6, 3.2], [-1.3, 2.45, 1.0], [.1, 2.7, 3.2]], { quien: 'pie', fov: 32, tras: [2.4, 3.2, 5] }); ref(e('si confesares'), e('Si hoy crees'), 'ROMANOS 10:9');
   P('Dios le levanto', 'resucita', [[0, 1.3, 4.4], [0, 1, -.5], [0, 1.2, 3.0], [0, 1, -.8]], { luz: () => 1.2 });
   P('seras salvo', 'alba', [[0, 1.9, 8.6], [0, 2.7, 0], [0, 2.0, 7.6], [0, 2.8, 0]], { quien: 'pie', tras: [0, 2.9, -4] });
-  P('Si hoy crees', 'alba', [[-1.5, 2.2, 6.0], [.05, 2.3, 1.5], [-1.3, 2.1, 5.6], [.05, 2.3, 1.5]], { quien: 'ora', tras: [.6, 3, -4] }); rot(e('Si hoy crees') + .4, e('Señor Jesus'), 'ORA CONMIGO', 300, 130, De);
+  P('Si hoy crees', 'alba', [[-1.5, 2.2, 6.0], [.05, 2.3, 1.5], [-1.3, 2.1, 5.6], [.05, 2.3, 1.5]], { quien: 'ora', tras: [.6, 3, -4] }); rot(e('Si hoy crees') + .4, e('Señor Jesus'), 'ORA CONMIGO', 300, 96, { al: 'right', x: 1810, osc: 1 });
   P('Señor Jesus', 'alba', [[1.7, 2.0, 5.2], [.1, 2.0, 2.4], [1.45, 1.95, 4.9], [.1, 2.05, 2.4]], { quien: 'ora', fov: 32, tras: [-.8, 2.8, -4] });
   P('Mis obras no', 'alba', [[-1.9, 2.5, 1.5], [.1, 1.95, 3.0], [-1.7, 2.45, 1.4], [.1, 1.95, 3.0]], { quien: 'ora', fov: 32, tras: [2.6, 3.2, 5.4] });
   P('Creo que tu', 'alba', [[.1, 2.1, 6.6], [.02, 2.8, 0], [.1, 2.1, 5.9], [.02, 3.0, 0]], { quien: 'ora', tras: [0, 3.1, -2] });
@@ -223,8 +223,8 @@ export function guion() {
   P('Si hoy creiste', 'alba', [[2.2, 2.0, 7.4], [0, 2.6, 0], [1.7, 2.0, 6.8], [0, 2.7, 0]], { quien: 'pie', tras: [0, 2.8, -4] });
   P('Empieza a leer', D, [[2.7, 1.75, 2.9], [0, .95, .3], [2.2, 1.6, 2.7], [0, .95, .3]], { escribe: () => 1 }); rot(e('Empieza a leer') + .3, e('y busca una'), 'EVANGELIO', 270, 104, I); rot(e('Empieza a leer') + .5, e('y busca una'), 'DE JUAN', 385, 104, I);
   P('y busca una', 'quinientos', [[-1.8, 3.4, 9.4], [0, 1.9, -4], [-1.4, 3.5, 8.8], [0, 2.0, -4]], { fov: 36 });
-  const eu = en('Estaba escrito', es + 1) - .1; P(eu, D, [[-2.6, 2.2, 3.5], [.1, 1.05, 0], [-2.8, 2.1, 3.3], [.1, 1.1, 0]], { fov: 38, escribe: () => 1 }); rot(eu + .1, en('y se cumplio') - .1, 'ESTABA ESCRITO', 330, 140);
-  P('y se cumplio', 'alba', [[0, 1.9, 7.2], [0, 2.9, 0], [0, 2.1, 8.4], [0, 2.9, 0]], { tras: [0, 3.0, -4], acabado: { fr: .6 } }); rot(en('y se cumplio') - .05, 9999, 'Y SE CUMPLIÓ', 260, 140);
+  const eu = en('Estaba escrito', es + 1) - .1; P(eu, D, [[-2.6, 2.2, 3.5], [.1, 1.05, 0], [-2.8, 2.1, 3.3], [.1, 1.1, 0]], { fov: 38, escribe: () => 1 }); rot(eu + .1, en('y se cumplio') - .1, 'ESTABA ESCRITO', 330, 124, { al: 'right', x: 1800 });
+  P('y se cumplio', 'alba', [[0, 1.9, 8.2], [0, 3.6, 0], [0, 2.1, 9.4], [0, 3.6, 0]], { tras: [0, 3.0, -4], acabado: { fr: .6 } }); rot(en('y se cumplio') - .05, 9999, 'Y SE CUMPLIÓ', 236, 150, { osc: 1 });
   // música y efectos
   const C = (c, q, v) => clima(c, typeof q === 'number' ? q : e(q, v)), S = (q, n, g = .6, d = 0) => son((typeof q === 'number' ? q : e(q)) + d, n, g);
   C('misterio', 0); C('vacio', 'Siglos despues ese'); C('tension', 'Todos los que'); C('misterio', 'Casi las mismas'); C('vacio', 'Horadaron'); C('misterio', 'Casi tres siglos'); C('ternura', 'Dios con nosotros'); C('misterio', 'Y donde iba'); C('camino', 'Habia un problema'); C('ternura', 'y Jesus nacio'); C('camino', 'Unos quinientos'); C('gloria', 'Asi entra'); C('tension', 'Dias despues'); C('misterio', 'Zacarias escribio'); C('tension', 'Judas las arrojo'); C('misterio', 'En Babilonia'); C('tension', 'la ciudad y'); C('ternura', 'Y vino'); C('vacio', 'Esa noche en'); C('tension', 'Lo arrestan'); C('misterio', 'Isaias lo habia'); C('vacio', 'Mas el herido'); C('ternura', 'Acuerdate de'); C('misterio', 'Por eso Dios'); C('ternura', 'como la nieve'); C('vacio', 'Eso se compro'); C('misterio', 'Sabes que'); C('vacio', 'Un hombre rico'); C('misterio', 'Termino ahi'); C('tension', 'Como estuvo'); C('misterio', 'Muy de mañana'); C('gloria', 'No esta aqui'); C('camino', 'Ese mismo dia'); C('ternura', 'Se sientan'); C('gloria', 'Era Jesus'); C('ternura', 'No ardia'); C('misterio', 'Esa noche se'); C('gloria', 'Estaba escrito', es); C('misterio', 'Pero faltaba'); C('ternura', 'Pon aqui'); C('gloria', 'Señor mio'); C('vacio', 'Y ahora te'); C('ternura', 'Por eso murio'); C('gloria', 'Por gracia'); C('ternura', 'Si hoy crees'); C('gloria', 'Si hoy creiste');
