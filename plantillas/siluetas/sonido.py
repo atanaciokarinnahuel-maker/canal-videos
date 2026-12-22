@@ -71,7 +71,7 @@ ir = R(1.6) * np.exp(-T(1.6) * 3.6); ir = filt(ir, 3600); ir /= np.sqrt((ir ** 2
 for f in I['frases']:
     if f['dios']: a, b = int(f['ini'] * SR), int(f['fin'] * SR); w = sg.fftconvolve(v[a:b], ir)[: n - a] * .4; VZ[a:a + len(w), 0] += w; VZ[a:a + len(w), 1] += np.roll(w, 700)
 env = filt(np.abs(v), 6); env = np.clip(env / (np.percentile(env, 90) + 1e-9), 0, 1)[:, None]
-fondo = MU * (1 - .5 * env) * .8 + FX * (1 - .35 * env) * .34
+import os; fondo = (MU * (1 - .5 * env) * .8 + FX * (1 - .35 * env) * .34) * float(os.environ.get('FONDO', 1))  # FONDO=.7 baja música y efectos
 # control: la voz tiene que quedar unos 8 dB sobre el fondo (banda del habla) en cada frase; si no, baja el fondo ahí
 hv, hf = filt(v, [300, 4000], 'band'), filt(fondo.mean(1), [300, 4000], 'band'); gan = np.ones(n); db = lambda x: 20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9); peor = 99
 paso = int(.4 * SR); nivel = db(hv[np.abs(hv) > .02])
