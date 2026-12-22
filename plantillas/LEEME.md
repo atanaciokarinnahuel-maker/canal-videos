@@ -46,3 +46,14 @@ Grabado antiguo sobre pergamino, dibujado por código en SVG. Carpeta `plantilla
 - `render.js` (Node + Playwright): `node render.js frames 0,5,10` para revisar cuadros; `node render.js full 0 860` y `node render.js full 860 1720` en paralelo para el video, y unir con ffmpeg.
 - Ritmo: una escena cada 4–8 s con cámara en movimiento continuo y subtítulos de 2–3 palabras. Es más lento que la regla de "algo cambia cada 1–2 s" del punto 1; es una prueba pedida por Karin el 14 nov.
 - Falta: música propia de la plantilla (los videos anteriores la generan con `musica.py`) y las escenas de los Shorts 2 a 19.
+
+## 6. Motor "siluetas" (22 dic 2026, el recomendado para Shorts de Bases Bíblicas)
+Figuras recortadas con luz de contorno, vertical nativo, cámara con profundidad, todo dibujado por código (sin imágenes ni créditos). Carpeta `plantillas/siluetas/`; ejemplo completo en `fuentes/prueba-siluetas-isaac/`.
+Se trabaja desde la carpeta del video:
+1. `corte.json` + `python3 <plantilla>/apretar_voz.py corte.json`: elige frases de una grabación, saca las pausas muertas, acelera un poco y deja `voz.wav` y `words.json`.
+2. `historia.js`: los planos del video, cada uno anclado a una palabra (`en('la leña')`), más golpes de cámara, sonidos y climas de música.
+3. `bash <plantilla>/hoja.sh 0 14`: un cuadro por plano para revisar.
+4. `bash <plantilla>/armar.sh salida.mp4`: imagen, sonido y mezcla (unos 2 minutos y medio para 1 minuto de video).
+5. `python3 <plantilla>/revisar.py salida.mp4 words.json`: revisor de ritmo, silencios y volumen. No predice vistas.
+- `motor.js` trae personajes articulados (`abraham`, `isaac`, `juan`, `jesus`; se agregan más en `ROPA`), oveja y carnero, altar, zarza, cruz, tienda, fuego, agua, montes, rayos y subtítulos. Las figuras no tienen rasgos de cara a propósito.
+- Diagnóstico y listas para hacer y publicar: `ideas/2026-12-22-diagnostico-y-guia-de-retencion.md`.

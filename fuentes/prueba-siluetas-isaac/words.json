@@ -1,0 +1,1036 @@
+{
+"words": [
+{
+"text": "Un",
+"start": 0.0,
+"end": 0.185
+},
+{
+"text": "hijo",
+"start": 0.225,
+"end": 0.422
+},
+{
+"text": "le",
+"start": 0.501,
+"end": 0.58
+},
+{
+"text": "hizo",
+"start": 0.619,
+"end": 0.816
+},
+{
+"text": "a",
+"start": 0.843,
+"end": 0.917
+},
+{
+"text": "su",
+"start": 0.894,
+"end": 0.973
+},
+{
+"text": "padre",
+"start": 1.131,
+"end": 1.446
+},
+{
+"text": "una",
+"start": 1.525,
+"end": 1.604
+},
+{
+"text": "pregunta…",
+"start": 1.682,
+"end": 2.411
+},
+{
+"text": "y",
+"start": 2.45,
+"end": 2.524
+},
+{
+"text": "la",
+"start": 2.569,
+"end": 2.647
+},
+{
+"text": "respuesta",
+"start": 2.963,
+"end": 3.278
+},
+{
+"text": "tardó",
+"start": 3.435,
+"end": 3.751
+},
+{
+"text": "unos",
+"start": 3.908,
+"end": 4.066
+},
+{
+"text": "dos",
+"start": 4.144,
+"end": 4.381
+},
+{
+"text": "mil",
+"start": 4.618,
+"end": 4.854
+},
+{
+"text": "años",
+"start": 4.932,
+"end": 5.327
+},
+{
+"text": "en",
+"start": 5.406,
+"end": 5.484
+},
+{
+"text": "llegar.",
+"start": 5.563,
+"end": 5.957
+},
+{
+"text": "Abraham",
+"start": 6.143,
+"end": 6.611
+},
+{
+"text": "había",
+"start": 6.689,
+"end": 6.848
+},
+{
+"text": "esperado",
+"start": 7.005,
+"end": 7.399
+},
+{
+"text": "veinticinco",
+"start": 7.439,
+"end": 8.265
+},
+{
+"text": "años",
+"start": 8.424,
+"end": 8.739
+},
+{
+"text": "a",
+"start": 8.817,
+"end": 8.896
+},
+{
+"text": "ese",
+"start": 9.014,
+"end": 9.133
+},
+{
+"text": "hijo.",
+"start": 9.212,
+"end": 9.611
+},
+{
+"text": "Hasta",
+"start": 9.75,
+"end": 9.908
+},
+{
+"text": "que",
+"start": 9.987,
+"end": 10.066
+},
+{
+"text": "un",
+"start": 10.145,
+"end": 10.223
+},
+{
+"text": "día,",
+"start": 10.381,
+"end": 10.72
+},
+{
+"text": "Dios",
+"start": 10.798,
+"end": 11.113
+},
+{
+"text": "le",
+"start": 11.153,
+"end": 11.227
+},
+{
+"text": "habló:",
+"start": 11.271,
+"end": 11.586
+},
+{
+"text": "Toma",
+"start": 11.791,
+"end": 12.147,
+"dios": 1
+},
+{
+"text": "ahora",
+"start": 12.226,
+"end": 12.463,
+"dios": 1
+},
+{
+"text": "tu",
+"start": 12.541,
+"end": 12.699,
+"dios": 1
+},
+{
+"text": "hijo,",
+"start": 12.739,
+"end": 13.278,
+"dios": 1
+},
+{
+"text": "tu",
+"start": 13.357,
+"end": 13.436,
+"dios": 1
+},
+{
+"text": "único,",
+"start": 13.515,
+"end": 14.118,
+"dios": 1
+},
+{
+"text": "Isaac,",
+"start": 14.236,
+"end": 14.911,
+"dios": 1
+},
+{
+"text": "a",
+"start": 14.95,
+"end": 15.024,
+"dios": 1
+},
+{
+"text": "quien",
+"start": 15.068,
+"end": 15.226,
+"dios": 1
+},
+{
+"text": "amas…",
+"start": 15.304,
+"end": 15.819,
+"dios": 1
+},
+{
+"text": "y",
+"start": 15.859,
+"end": 15.933,
+"dios": 1
+},
+{
+"text": "ofrécelo",
+"start": 16.016,
+"end": 16.528,
+"dios": 1
+},
+{
+"text": "en",
+"start": 16.568,
+"end": 16.642,
+"dios": 1
+},
+{
+"text": "holocausto",
+"start": 16.687,
+"end": 17.317,
+"dios": 1
+},
+{
+"text": "sobre",
+"start": 17.396,
+"end": 17.632,
+"dios": 1
+},
+{
+"text": "uno",
+"start": 17.711,
+"end": 17.868,
+"dios": 1
+},
+{
+"text": "de",
+"start": 17.947,
+"end": 18.026,
+"dios": 1
+},
+{
+"text": "los",
+"start": 18.105,
+"end": 18.184,
+"dios": 1
+},
+{
+"text": "montes",
+"start": 18.263,
+"end": 18.656,
+"dios": 1
+},
+{
+"text": "de",
+"start": 18.696,
+"end": 18.77,
+"dios": 1
+},
+{
+"text": "Moriah.",
+"start": 18.815,
+"end": 19.291,
+"dios": 1
+},
+{
+"text": "Entonces",
+"start": 19.434,
+"end": 20.064
+},
+{
+"text": "pone",
+"start": 20.143,
+"end": 20.379
+},
+{
+"text": "la",
+"start": 20.419,
+"end": 20.493
+},
+{
+"text": "leña",
+"start": 20.536,
+"end": 20.852
+},
+{
+"text": "sobre",
+"start": 20.931,
+"end": 21.088
+},
+{
+"text": "su",
+"start": 21.167,
+"end": 21.324
+},
+{
+"text": "hijo…",
+"start": 21.403,
+"end": 21.798
+},
+{
+"text": "y",
+"start": 21.837,
+"end": 21.911
+},
+{
+"text": "suben",
+"start": 21.956,
+"end": 22.349
+},
+{
+"text": "juntos.",
+"start": 22.428,
+"end": 22.989
+},
+{
+"text": "Y",
+"start": 23.137,
+"end": 23.211
+},
+{
+"text": "en",
+"start": 23.217,
+"end": 23.291
+},
+{
+"text": "el",
+"start": 23.295,
+"end": 23.374
+},
+{
+"text": "camino,",
+"start": 23.453,
+"end": 23.97
+},
+{
+"text": "Isaac",
+"start": 24.037,
+"end": 24.43
+},
+{
+"text": "pregunta:",
+"start": 24.509,
+"end": 25.061
+},
+{
+"text": "Padre,",
+"start": 25.159,
+"end": 25.618
+},
+{
+"text": "aquí",
+"start": 25.697,
+"end": 25.894
+},
+{
+"text": "están",
+"start": 25.933,
+"end": 26.17
+},
+{
+"text": "el",
+"start": 26.209,
+"end": 26.283
+},
+{
+"text": "fuego",
+"start": 26.406,
+"end": 26.643
+},
+{
+"text": "y",
+"start": 26.721,
+"end": 26.795
+},
+{
+"text": "la",
+"start": 26.8,
+"end": 26.88
+},
+{
+"text": "leña…",
+"start": 26.958,
+"end": 27.368
+},
+{
+"text": "pero",
+"start": 27.427,
+"end": 27.663
+},
+{
+"text": "¿dónde",
+"start": 27.937,
+"end": 28.252
+},
+{
+"text": "está",
+"start": 28.33,
+"end": 28.489
+},
+{
+"text": "el",
+"start": 28.528,
+"end": 28.602
+},
+{
+"text": "cordero?",
+"start": 28.646,
+"end": 29.197
+},
+{
+"text": "Llegan",
+"start": 29.605,
+"end": 29.92
+},
+{
+"text": "arriba.",
+"start": 29.999,
+"end": 30.393
+},
+{
+"text": "Abraham",
+"start": 30.509,
+"end": 30.903
+},
+{
+"text": "edifica",
+"start": 30.981,
+"end": 31.455
+},
+{
+"text": "el",
+"start": 31.494,
+"end": 31.568
+},
+{
+"text": "altar,",
+"start": 31.612,
+"end": 32.121
+},
+{
+"text": "ata",
+"start": 32.168,
+"end": 32.484
+},
+{
+"text": "a",
+"start": 32.523,
+"end": 32.597
+},
+{
+"text": "su",
+"start": 32.642,
+"end": 32.799
+},
+{
+"text": "hijo…",
+"start": 32.878,
+"end": 33.286
+},
+{
+"text": "y",
+"start": 33.326,
+"end": 33.4
+},
+{
+"text": "levanta",
+"start": 33.444,
+"end": 33.917
+},
+{
+"text": "el",
+"start": 33.956,
+"end": 34.03
+},
+{
+"text": "cuchillo.",
+"start": 34.074,
+"end": 34.64
+},
+{
+"text": "Una",
+"start": 34.914,
+"end": 35.071
+},
+{
+"text": "voz",
+"start": 35.15,
+"end": 35.386
+},
+{
+"text": "desde",
+"start": 35.465,
+"end": 35.623
+},
+{
+"text": "el",
+"start": 35.662,
+"end": 35.736
+},
+{
+"text": "cielo",
+"start": 35.859,
+"end": 36.095
+},
+{
+"text": "lo",
+"start": 36.174,
+"end": 36.253
+},
+{
+"text": "detiene:",
+"start": 36.332,
+"end": 36.904
+},
+{
+"text": "¡Abraham,",
+"start": 37.029,
+"end": 37.954,
+"dios": 1
+},
+{
+"text": "Abraham!",
+"start": 38.028,
+"end": 38.816,
+"dios": 1
+},
+{
+"text": "No",
+"start": 39.016,
+"end": 39.095,
+"dios": 1
+},
+{
+"text": "extiendas",
+"start": 39.174,
+"end": 39.804,
+"dios": 1
+},
+{
+"text": "tu",
+"start": 39.883,
+"end": 39.962,
+"dios": 1
+},
+{
+"text": "mano",
+"start": 40.04,
+"end": 40.316,
+"dios": 1
+},
+{
+"text": "sobre",
+"start": 40.356,
+"end": 40.592,
+"dios": 1
+},
+{
+"text": "el",
+"start": 40.632,
+"end": 40.706,
+"dios": 1
+},
+{
+"text": "muchacho.",
+"start": 40.75,
+"end": 41.301,
+"dios": 1
+},
+{
+"text": "Abraham",
+"start": 41.501,
+"end": 41.973
+},
+{
+"text": "alza",
+"start": 42.053,
+"end": 42.21
+},
+{
+"text": "los",
+"start": 42.289,
+"end": 42.446
+},
+{
+"text": "ojos,",
+"start": 42.525,
+"end": 43.049
+},
+{
+"text": "y",
+"start": 43.089,
+"end": 43.163
+},
+{
+"text": "ve",
+"start": 43.207,
+"end": 43.285
+},
+{
+"text": "un",
+"start": 43.325,
+"end": 43.399
+},
+{
+"text": "carnero",
+"start": 43.444,
+"end": 43.837
+},
+{
+"text": "trabado",
+"start": 43.916,
+"end": 44.31
+},
+{
+"text": "por",
+"start": 44.389,
+"end": 44.468
+},
+{
+"text": "los",
+"start": 44.546,
+"end": 44.704
+},
+{
+"text": "cuernos",
+"start": 44.782,
+"end": 45.177
+},
+{
+"text": "en",
+"start": 45.217,
+"end": 45.291
+},
+{
+"text": "un",
+"start": 45.334,
+"end": 45.413
+},
+{
+"text": "zarzal.",
+"start": 45.532,
+"end": 46.032
+},
+{
+"text": "Pero",
+"start": 46.177,
+"end": 46.334
+},
+{
+"text": "fíjate:",
+"start": 46.413,
+"end": 46.927
+},
+{
+"text": "Isaac",
+"start": 47.046,
+"end": 47.401
+},
+{
+"text": "preguntó",
+"start": 47.479,
+"end": 47.952
+},
+{
+"text": "por",
+"start": 48.031,
+"end": 48.11
+},
+{
+"text": "un",
+"start": 48.189,
+"end": 48.267
+},
+{
+"text": "cordero…",
+"start": 48.306,
+"end": 48.87
+},
+{
+"text": "y",
+"start": 48.91,
+"end": 48.984
+},
+{
+"text": "apareció",
+"start": 49.027,
+"end": 49.501
+},
+{
+"text": "un",
+"start": 49.579,
+"end": 49.658
+},
+{
+"text": "carnero.",
+"start": 49.737,
+"end": 50.199
+},
+{
+"text": "La",
+"start": 50.265,
+"end": 50.344
+},
+{
+"text": "pregunta",
+"start": 50.424,
+"end": 50.896
+},
+{
+"text": "quedó",
+"start": 50.975,
+"end": 51.212
+},
+{
+"text": "abierta.",
+"start": 51.29,
+"end": 51.841
+},
+{
+"text": "Siglos",
+"start": 52.303,
+"end": 52.619
+},
+{
+"text": "después,",
+"start": 52.698,
+"end": 53.393
+},
+{
+"text": "junto",
+"start": 53.687,
+"end": 53.884
+},
+{
+"text": "al",
+"start": 53.963,
+"end": 54.042
+},
+{
+"text": "río",
+"start": 54.122,
+"end": 54.279
+},
+{
+"text": "Jordán,",
+"start": 54.358,
+"end": 54.937
+},
+{
+"text": "Juan",
+"start": 55.016,
+"end": 55.173
+},
+{
+"text": "el",
+"start": 55.252,
+"end": 55.331
+},
+{
+"text": "Bautista",
+"start": 55.371,
+"end": 55.961
+},
+{
+"text": "ve",
+"start": 56.04,
+"end": 56.119
+},
+{
+"text": "venir",
+"start": 56.197,
+"end": 56.434
+},
+{
+"text": "a",
+"start": 56.513,
+"end": 56.587
+},
+{
+"text": "Jesús,",
+"start": 56.592,
+"end": 57.278
+},
+{
+"text": "y",
+"start": 57.318,
+"end": 57.392
+},
+{
+"text": "dice:",
+"start": 57.435,
+"end": 57.83
+},
+{
+"text": "He",
+"start": 57.946,
+"end": 58.103
+},
+{
+"text": "aquí",
+"start": 58.183,
+"end": 58.497
+},
+{
+"text": "el",
+"start": 58.576,
+"end": 58.655
+},
+{
+"text": "Cordero",
+"start": 58.734,
+"end": 59.285
+},
+{
+"text": "de",
+"start": 59.364,
+"end": 59.438
+},
+{
+"text": "Dios,",
+"start": 59.443,
+"end": 60.039
+},
+{
+"text": "que",
+"start": 60.115,
+"end": 60.194
+},
+{
+"text": "quita",
+"start": 60.352,
+"end": 60.588
+},
+{
+"text": "el",
+"start": 60.667,
+"end": 60.746
+},
+{
+"text": "pecado",
+"start": 60.824,
+"end": 61.297
+},
+{
+"text": "del",
+"start": 61.376,
+"end": 61.455
+},
+{
+"text": "mundo.",
+"start": 61.534,
+"end": 62.007
+},
+{
+"text": "En",
+"start": 62.337,
+"end": 62.416
+},
+{
+"text": "Moriah,",
+"start": 62.495,
+"end": 63.102
+},
+{
+"text": "Dios",
+"start": 63.181,
+"end": 63.418
+},
+{
+"text": "detuvo",
+"start": 63.497,
+"end": 63.89
+},
+{
+"text": "el",
+"start": 63.93,
+"end": 64.004
+},
+{
+"text": "cuchillo.",
+"start": 64.047,
+"end": 64.599
+},
+{
+"text": "En",
+"start": 64.721,
+"end": 64.799
+},
+{
+"text": "la",
+"start": 64.878,
+"end": 64.957
+},
+{
+"text": "cruz…",
+"start": 65.035,
+"end": 65.61
+},
+{
+"text": "no",
+"start": 65.689,
+"end": 65.768
+},
+{
+"text": "lo",
+"start": 65.847,
+"end": 65.926
+},
+{
+"text": "detuvo.",
+"start": 66.044,
+"end": 66.477
+}
+],
+"frases": [
+{
+"t": "Un hijo le hizo a su padre una pregunta… y la respuesta tardó unos dos mil años en llegar.",
+"ini": 0.0,
+"fin": 6.023,
+"dios": false
+},
+{
+"t": "Abraham había esperado veinticinco años a ese hijo.",
+"ini": 6.143,
+"fin": 9.611,
+"dios": false
+},
+{
+"t": "Hasta que un día, Dios le habló:",
+"ini": 9.731,
+"fin": 11.671,
+"dios": false
+},
+{
+"t": "Toma ahora tu hijo, tu único, Isaac, a quien amas… y ofrécelo en holocausto sobre uno de los montes de Moriah.",
+"ini": 11.791,
+"fin": 19.291,
+"dios": true
+},
+{
+"t": "Entonces pone la leña sobre su hijo… y suben juntos.",
+"ini": 19.41,
+"fin": 22.989,
+"dios": false
+},
+{
+"t": "Y en el camino, Isaac pregunta: Padre, aquí están el fuego y la leña… pero ¿dónde está el cordero?",
+"ini": 23.109,
+"fin": 29.197,
+"dios": false
+},
+{
+"t": "Llegan arriba. Abraham edifica el altar, ata a su hijo… y levanta el cuchillo.",
+"ini": 29.547,
+"fin": 34.64,
+"dios": false
+},
+{
+"t": "Una voz desde el cielo lo detiene:",
+"ini": 34.89,
+"fin": 36.904,
+"dios": false
+},
+{
+"t": "¡Abraham, Abraham! No extiendas tu mano sobre el muchacho.",
+"ini": 37.024,
+"fin": 41.357,
+"dios": true
+},
+{
+"t": "Abraham alza los ojos, y ve un carnero trabado por los cuernos en un zarzal.",
+"ini": 41.477,
+"fin": 46.032,
+"dios": false
+},
+{
+"t": "Pero fíjate: Isaac preguntó por un cordero… y apareció un carnero. La pregunta quedó abierta.",
+"ini": 46.152,
+"fin": 51.898,
+"dios": false
+},
+{
+"t": "Siglos después,",
+"ini": 52.248,
+"fin": 53.526,
+"dios": false
+},
+{
+"t": "junto al río Jordán, Juan el Bautista ve venir a Jesús, y dice: He aquí el Cordero de Dios, que quita el pecado del mundo.",
+"ini": 53.646,
+"fin": 62.067,
+"dios": false
+},
+{
+"t": "En Moriah, Dios detuvo el cuchillo. En la cruz… no lo detuvo.",
+"ini": 62.317,
+"fin": 66.493,
+"dios": false
+}
+],
+"voice_dur": 67.373
+}
