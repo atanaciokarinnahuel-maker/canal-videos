@@ -1,0 +1,982 @@
+{
+"words": [
+{
+"text": "Al",
+"start": 0.056,
+"end": 0.13
+},
+{
+"text": "monte",
+"start": 0.204,
+"end": 0.5
+},
+{
+"text": "subieron",
+"start": 0.611,
+"end": 1.019
+},
+{
+"text": "dos:",
+"start": 1.167,
+"end": 1.491
+},
+{
+"text": "Abraham",
+"start": 1.625,
+"end": 2.218
+},
+{
+"text": "y",
+"start": 2.292,
+"end": 2.366
+},
+{
+"text": "su",
+"start": 2.44,
+"end": 2.514
+},
+{
+"text": "hijo.",
+"start": 2.588,
+"end": 3.023
+},
+{
+"text": "Pero",
+"start": 3.219,
+"end": 3.367
+},
+{
+"text": "cuando",
+"start": 3.441,
+"end": 3.589
+},
+{
+"text": "la",
+"start": 3.663,
+"end": 3.737
+},
+{
+"text": "Biblia",
+"start": 3.774,
+"end": 4.108
+},
+{
+"text": "cuenta",
+"start": 4.145,
+"end": 4.404
+},
+{
+"text": "el",
+"start": 4.478,
+"end": 4.552
+},
+{
+"text": "regreso…",
+"start": 4.663,
+"end": 5.371
+},
+{
+"text": "nombra",
+"start": 5.409,
+"end": 5.853
+},
+{
+"text": "a",
+"start": 5.927,
+"end": 6.001
+},
+{
+"text": "uno",
+"start": 6.075,
+"end": 6.223
+},
+{
+"text": "solo.",
+"start": 6.297,
+"end": 6.733
+},
+{
+"text": "Dice:",
+"start": 6.988,
+"end": 7.359
+},
+{
+"text": "Y",
+"start": 7.636,
+"end": 7.71
+},
+{
+"text": "volvió",
+"start": 7.784,
+"end": 8.081
+},
+{
+"text": "Abraham",
+"start": 8.155,
+"end": 8.599
+},
+{
+"text": "a",
+"start": 8.636,
+"end": 8.71
+},
+{
+"text": "sus",
+"start": 8.784,
+"end": 8.896
+},
+{
+"text": "siervos.",
+"start": 8.933,
+"end": 9.53
+},
+{
+"text": "¿Y",
+"start": 9.706,
+"end": 9.869
+},
+{
+"text": "dónde",
+"start": 9.943,
+"end": 10.165
+},
+{
+"text": "está",
+"start": 10.239,
+"end": 10.387
+},
+{
+"text": "Isaac?",
+"start": 10.498,
+"end": 11.012
+},
+{
+"text": "Isaac",
+"start": 11.322,
+"end": 11.766
+},
+{
+"text": "estaba",
+"start": 11.877,
+"end": 12.136
+},
+{
+"text": "vivo:",
+"start": 12.211,
+"end": 12.798
+},
+{
+"text": "Dios",
+"start": 13.058,
+"end": 13.354
+},
+{
+"text": "había",
+"start": 13.428,
+"end": 13.724
+},
+{
+"text": "detenido",
+"start": 13.798,
+"end": 14.169
+},
+{
+"text": "el",
+"start": 14.206,
+"end": 14.28
+},
+{
+"text": "cuchillo.",
+"start": 14.317,
+"end": 14.877
+},
+{
+"text": "Pero",
+"start": 15.026,
+"end": 15.175
+},
+{
+"text": "ahí,",
+"start": 15.249,
+"end": 15.744
+},
+{
+"text": "el",
+"start": 15.818,
+"end": 15.892
+},
+{
+"text": "texto",
+"start": 16.077,
+"end": 16.263
+},
+{
+"text": "no",
+"start": 16.337,
+"end": 16.411
+},
+{
+"text": "lo",
+"start": 16.485,
+"end": 16.559
+},
+{
+"text": "nombra.",
+"start": 16.596,
+"end": 17.05
+},
+{
+"text": "Y",
+"start": 17.341,
+"end": 17.415
+},
+{
+"text": "mira",
+"start": 17.489,
+"end": 17.712
+},
+{
+"text": "lo",
+"start": 17.786,
+"end": 17.86
+},
+{
+"text": "que",
+"start": 17.897,
+"end": 17.971
+},
+{
+"text": "Abraham",
+"start": 18.008,
+"end": 18.378
+},
+{
+"text": "había",
+"start": 18.452,
+"end": 18.675
+},
+{
+"text": "dicho",
+"start": 18.712,
+"end": 18.971
+},
+{
+"text": "antes",
+"start": 19.045,
+"end": 19.267
+},
+{
+"text": "de",
+"start": 19.304,
+"end": 19.378
+},
+{
+"text": "subir:",
+"start": 19.415,
+"end": 19.929
+},
+{
+"text": "Yo",
+"start": 20.129,
+"end": 20.278
+},
+{
+"text": "y",
+"start": 20.315,
+"end": 20.389
+},
+{
+"text": "el",
+"start": 20.389,
+"end": 20.463
+},
+{
+"text": "muchacho",
+"start": 20.5,
+"end": 21.018
+},
+{
+"text": "iremos",
+"start": 21.092,
+"end": 21.463
+},
+{
+"text": "hasta",
+"start": 21.537,
+"end": 21.685
+},
+{
+"text": "allí",
+"start": 21.796,
+"end": 22.129
+},
+{
+"text": "y",
+"start": 22.166,
+"end": 22.241
+},
+{
+"text": "adoraremos,",
+"start": 22.278,
+"end": 23.19
+},
+{
+"text": "y",
+"start": 23.375,
+"end": 23.449
+},
+{
+"text": "volveremos",
+"start": 23.486,
+"end": 24.116
+},
+{
+"text": "a",
+"start": 24.153,
+"end": 24.227
+},
+{
+"text": "vosotros.",
+"start": 24.301,
+"end": 24.977
+},
+{
+"text": "Volveremos.",
+"start": 25.259,
+"end": 26.222
+},
+{
+"text": "¡Los",
+"start": 26.37,
+"end": 26.592
+},
+{
+"text": "dos!",
+"start": 26.666,
+"end": 27.2
+},
+{
+"text": "¿Cómo",
+"start": 27.441,
+"end": 27.64
+},
+{
+"text": "podía",
+"start": 27.714,
+"end": 28.01
+},
+{
+"text": "estar",
+"start": 28.084,
+"end": 28.38
+},
+{
+"text": "tan",
+"start": 28.454,
+"end": 28.677
+},
+{
+"text": "seguro…",
+"start": 28.788,
+"end": 29.329
+},
+{
+"text": "si",
+"start": 29.445,
+"end": 29.519
+},
+{
+"text": "Dios",
+"start": 29.593,
+"end": 29.89
+},
+{
+"text": "le",
+"start": 29.964,
+"end": 30.038
+},
+{
+"text": "había",
+"start": 30.038,
+"end": 30.26
+},
+{
+"text": "pedido",
+"start": 30.334,
+"end": 30.63
+},
+{
+"text": "a",
+"start": 30.704,
+"end": 30.778
+},
+{
+"text": "su",
+"start": 30.816,
+"end": 30.89
+},
+{
+"text": "hijo?",
+"start": 30.927,
+"end": 31.334
+},
+{
+"text": "Hebreos",
+"start": 31.591,
+"end": 31.909
+},
+{
+"text": "lo",
+"start": 31.946,
+"end": 32.02
+},
+{
+"text": "explica:",
+"start": 32.057,
+"end": 32.678
+},
+{
+"text": "pensaba",
+"start": 32.909,
+"end": 33.279
+},
+{
+"text": "que",
+"start": 33.353,
+"end": 33.428
+},
+{
+"text": "Dios",
+"start": 33.502,
+"end": 33.798
+},
+{
+"text": "es",
+"start": 33.872,
+"end": 33.946
+},
+{
+"text": "poderoso",
+"start": 34.02,
+"end": 34.539
+},
+{
+"text": "para",
+"start": 34.613,
+"end": 34.761
+},
+{
+"text": "levantar,",
+"start": 34.983,
+"end": 35.687
+},
+{
+"text": "aun",
+"start": 35.724,
+"end": 36.094
+},
+{
+"text": "de",
+"start": 36.131,
+"end": 36.205
+},
+{
+"text": "entre",
+"start": 36.242,
+"end": 36.465
+},
+{
+"text": "los",
+"start": 36.539,
+"end": 36.687
+},
+{
+"text": "muertos.",
+"start": 36.761,
+"end": 37.404
+},
+{
+"text": "Ahora",
+"start": 37.723,
+"end": 38.019
+},
+{
+"text": "sigue",
+"start": 38.241,
+"end": 38.464
+},
+{
+"text": "leyendo,",
+"start": 38.575,
+"end": 39.112
+},
+{
+"text": "y",
+"start": 39.26,
+"end": 39.334
+},
+{
+"text": "busca",
+"start": 39.408,
+"end": 39.704
+},
+{
+"text": "a",
+"start": 39.729,
+"end": 39.803
+},
+{
+"text": "Isaac.",
+"start": 39.778,
+"end": 40.339
+},
+{
+"text": "¿Sabes",
+"start": 40.493,
+"end": 40.789
+},
+{
+"text": "cuándo",
+"start": 40.863,
+"end": 41.159
+},
+{
+"text": "vuelve",
+"start": 41.233,
+"end": 41.455
+},
+{
+"text": "a",
+"start": 41.493,
+"end": 41.567
+},
+{
+"text": "aparecer",
+"start": 41.567,
+"end": 41.974
+},
+{
+"text": "en",
+"start": 42.011,
+"end": 42.085
+},
+{
+"text": "escena?",
+"start": 42.159,
+"end": 42.539
+},
+{
+"text": "Dos",
+"start": 42.794,
+"end": 42.868
+},
+{
+"text": "capítulos",
+"start": 42.905,
+"end": 43.424
+},
+{
+"text": "después,",
+"start": 43.535,
+"end": 44.151
+},
+{
+"text": "en",
+"start": 44.206,
+"end": 44.28
+},
+{
+"text": "el",
+"start": 44.355,
+"end": 44.503
+},
+{
+"text": "campo,",
+"start": 44.688,
+"end": 45.026
+},
+{
+"text": "al",
+"start": 45.128,
+"end": 45.202
+},
+{
+"text": "caer",
+"start": 45.276,
+"end": 45.498
+},
+{
+"text": "la",
+"start": 45.572,
+"end": 45.646
+},
+{
+"text": "tarde…",
+"start": 45.757,
+"end": 46.128
+},
+{
+"text": "el",
+"start": 46.257,
+"end": 46.405
+},
+{
+"text": "día",
+"start": 46.48,
+"end": 46.702
+},
+{
+"text": "que",
+"start": 46.776,
+"end": 46.924
+},
+{
+"text": "llega",
+"start": 46.998,
+"end": 47.22
+},
+{
+"text": "su",
+"start": 47.294,
+"end": 47.368
+},
+{
+"text": "novia.",
+"start": 47.443,
+"end": 47.919
+},
+{
+"text": "Siglos",
+"start": 48.33,
+"end": 48.7
+},
+{
+"text": "después,",
+"start": 48.774,
+"end": 49.547
+},
+{
+"text": "otro",
+"start": 49.654,
+"end": 49.876
+},
+{
+"text": "Hijo",
+"start": 49.95,
+"end": 50.172
+},
+{
+"text": "salió",
+"start": 50.246,
+"end": 50.543
+},
+{
+"text": "cargando",
+"start": 50.617,
+"end": 50.987
+},
+{
+"text": "su",
+"start": 51.061,
+"end": 51.209
+},
+{
+"text": "cruz.",
+"start": 51.246,
+"end": 51.663
+},
+{
+"text": "Y",
+"start": 51.803,
+"end": 51.877
+},
+{
+"text": "esa",
+"start": 51.946,
+"end": 52.169
+},
+{
+"text": "vez,",
+"start": 52.317,
+"end": 52.627
+},
+{
+"text": "nadie",
+"start": 52.817,
+"end": 53.113
+},
+{
+"text": "detuvo",
+"start": 53.224,
+"end": 53.483
+},
+{
+"text": "la",
+"start": 53.558,
+"end": 53.632
+},
+{
+"text": "muerte.",
+"start": 53.706,
+"end": 54.192
+},
+{
+"text": "Murió…",
+"start": 54.429,
+"end": 55.012
+},
+{
+"text": "y",
+"start": 55.197,
+"end": 55.271
+},
+{
+"text": "al",
+"start": 55.271,
+"end": 55.345
+},
+{
+"text": "tercer",
+"start": 55.42,
+"end": 55.79
+},
+{
+"text": "día,",
+"start": 55.938,
+"end": 56.383
+},
+{
+"text": "resucitó.",
+"start": 56.531,
+"end": 57.345
+},
+{
+"text": "Subió",
+"start": 57.706,
+"end": 58.002
+},
+{
+"text": "al",
+"start": 58.076,
+"end": 58.15
+},
+{
+"text": "cielo,",
+"start": 58.224,
+"end": 58.733
+},
+{
+"text": "y",
+"start": 58.808,
+"end": 58.882
+},
+{
+"text": "hoy",
+"start": 58.956,
+"end": 59.104
+},
+{
+"text": "no",
+"start": 59.178,
+"end": 59.252
+},
+{
+"text": "lo",
+"start": 59.326,
+"end": 59.4
+},
+{
+"text": "vemos.",
+"start": 59.437,
+"end": 59.956
+},
+{
+"text": "¿Y",
+"start": 60.204,
+"end": 60.29
+},
+{
+"text": "cuándo",
+"start": 60.364,
+"end": 60.697
+},
+{
+"text": "lo",
+"start": 60.734,
+"end": 60.808
+},
+{
+"text": "volveremos",
+"start": 60.908,
+"end": 61.327
+},
+{
+"text": "a",
+"start": 61.364,
+"end": 61.438
+},
+{
+"text": "ver?",
+"start": 61.475,
+"end": 61.808
+},
+{
+"text": "Cuando",
+"start": 62.155,
+"end": 62.377
+},
+{
+"text": "venga…",
+"start": 62.451,
+"end": 63.083
+},
+{
+"text": "a",
+"start": 63.107,
+"end": 63.181
+},
+{
+"text": "buscar",
+"start": 63.206,
+"end": 63.502
+},
+{
+"text": "a",
+"start": 63.539,
+"end": 63.613
+},
+{
+"text": "su",
+"start": 63.65,
+"end": 63.724
+},
+{
+"text": "novia.",
+"start": 63.798,
+"end": 64.224
+}
+],
+"frases": [
+{
+"t": "Al monte subieron dos: Abraham y su hijo.",
+"ini": 0.0,
+"fin": 3.023,
+"dios": false
+},
+{
+"t": "Pero cuando la Biblia cuenta el regreso… nombra a uno solo.",
+"ini": 3.163,
+"fin": 6.733,
+"dios": false
+},
+{
+"t": "Dice: Y volvió Abraham a sus siervos.",
+"ini": 6.933,
+"fin": 9.53,
+"dios": false
+},
+{
+"t": "¿Y dónde está Isaac?",
+"ini": 9.67,
+"fin": 11.012,
+"dios": false
+},
+{
+"t": "Isaac estaba vivo: Dios había detenido el cuchillo.",
+"ini": 11.312,
+"fin": 14.877,
+"dios": false
+},
+{
+"t": "Pero ahí, el texto no lo nombra.",
+"ini": 15.017,
+"fin": 17.05,
+"dios": false
+},
+{
+"t": "Y mira lo que Abraham había dicho antes de subir:",
+"ini": 17.3,
+"fin": 19.929,
+"dios": false
+},
+{
+"t": "Yo y el muchacho iremos hasta allí y adoraremos, y volveremos a vosotros.",
+"ini": 20.069,
+"fin": 24.977,
+"dios": false
+},
+{
+"t": "Volveremos. ¡Los dos!",
+"ini": 25.227,
+"fin": 27.241,
+"dios": false
+},
+{
+"t": "¿Cómo podía estar tan seguro… si Dios le había pedido a su hijo?",
+"ini": 27.441,
+"fin": 31.334,
+"dios": false
+},
+{
+"t": "Hebreos lo explica: pensaba que Dios es poderoso para levantar, aun de entre los muertos.",
+"ini": 31.534,
+"fin": 37.404,
+"dios": false
+},
+{
+"t": "Ahora sigue leyendo, y busca a Isaac.",
+"ini": 37.704,
+"fin": 40.339,
+"dios": false
+},
+{
+"t": "¿Sabes cuándo vuelve a aparecer en escena?",
+"ini": 40.479,
+"fin": 42.539,
+"dios": false
+},
+{
+"t": "Dos capítulos después, en el campo, al caer la tarde… el día que llega su novia.",
+"ini": 42.739,
+"fin": 47.919,
+"dios": false
+},
+{
+"t": "Siglos después, otro Hijo salió cargando su cruz.",
+"ini": 48.269,
+"fin": 51.663,
+"dios": false
+},
+{
+"t": "Y esa vez, nadie detuvo la muerte.",
+"ini": 51.803,
+"fin": 54.192,
+"dios": false
+},
+{
+"t": "Murió… y al tercer día, resucitó.",
+"ini": 54.392,
+"fin": 57.345,
+"dios": false
+},
+{
+"t": "Subió al cielo, y hoy no lo vemos.",
+"ini": 57.645,
+"fin": 59.956,
+"dios": false
+},
+{
+"t": "¿Y cuándo lo volveremos a ver?",
+"ini": 60.156,
+"fin": 61.808,
+"dios": false
+},
+{
+"t": "Cuando venga… a buscar a su novia.",
+"ini": 62.108,
+"fin": 64.224,
+"dios": false
+}
+],
+"voice_dur": 65.106
+}

@@ -29,6 +29,7 @@ Fuentes: vidIQ (datos públicos del canal, comentarios, videos que explotaron en
 3. **Primer cuadro:** acción, personaje grande y 3 a 6 palabras. Se tiene que entender sin sonido.
 4. **Primeros 3 segundos:** la voz arranca en 0,0 s con lo más fuerte. Sin saludo, sin nombre del canal, sin "hoy vamos a ver".
 5. **Hueco abierto:** la pregunta se planta en los primeros segundos y se ve en pantalla hasta que se responde, cerca del 85 %.
+   **El conflicto entra antes del segundo 6:** en Isaac, Job y Judá la gente se fue entre el 4 y el 11, durante el contexto previo (datos de Studio en `2026-12-22-retencion-real-y-publicar-regreso-del-monte.md`).
 6. **Una sola idea por video.** Lo que no empuja a la respuesta se corta.
 7. **Ritmo:** cambio fuerte cada 2,5 s o menos en promedio; ningún plano de más de 4 s; un giro a la mitad.
 8. **Imagen:** vertical a pantalla completa. El dibujo muestra lo que dice la voz en ese instante.

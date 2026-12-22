@@ -1,0 +1,14 @@
+{"modelo":"eleven_v4","grave":1.0,
+"voces":{"narrador":"t3eeeqhBjrUqcrPvDqUn","abraham":"k0cKCpdFDYiojW6PwPrO"},
+"lineas":[
+{"v":"narrador","t":"[warmly] [curious] Al monte subieron dos: Abraham y su hijo. Pero cuando la Biblia cuenta el regreso… nombra a uno solo.","pausa":0.25},
+{"v":"narrador","t":"[conversational] Dice: Y volvió Abraham a sus siervos. [curious] ¿Y dónde está Isaac?","pausa":0.3},
+{"v":"narrador","t":"[warmly] Isaac estaba vivo: Dios había detenido el cuchillo. Pero ahí, el texto no lo nombra.","pausa":0.3},
+{"v":"narrador","t":"[curious] Y mira lo que Abraham había dicho antes de subir:","pausa":0.15},
+{"v":"abraham","t":"[elderly voice] [warmly] Yo y el muchacho iremos hasta allí y adoraremos, y volveremos a vosotros.","pausa":0.3},
+{"v":"narrador","t":"[amazed] Volveremos. ¡Los dos! [softly] ¿Cómo podía estar tan seguro… si Dios le había pedido a su hijo?","pausa":0.3},
+{"v":"narrador","t":"[warmly] Hebreos lo explica: pensaba que Dios es poderoso para levantar, aun de entre los muertos.","pausa":0.35},
+{"v":"narrador","t":"[curious] Ahora sigue leyendo, y busca a Isaac. ¿Sabes cuándo vuelve a aparecer en escena? [softly] Dos capítulos después, en el campo, al caer la tarde… [warmly] el día que llega su novia.","pausa":0.4},
+{"v":"narrador","t":"[softly] Siglos después, otro Hijo salió cargando su cruz. Y esa vez, nadie detuvo la muerte. Murió… [hopeful] y al tercer día, resucitó.","pausa":0.35},
+{"v":"narrador","t":"[softly] Subió al cielo, y hoy no lo vemos. [warmly] ¿Y cuándo lo volveremos a ver? [hopeful] Cuando venga… a buscar a su novia.","pausa":0.6}
+]}
