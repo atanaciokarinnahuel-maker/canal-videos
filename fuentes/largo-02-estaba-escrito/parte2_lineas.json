@@ -159,6 +159,21 @@
 },
 {
 "v": "narrador",
+"t": "[warmly] En Babilonia, el ángel Gabriel le había anunciado a Daniel algo que nadie esperaba oír del Mesías:",
+"pausa": 0.25
+},
+{
+"v": "angel",
+"t": "[softly] Se quitará la vida al Mesías, mas no por sí.",
+"pausa": 0.45
+},
+{
+"v": "narrador",
+"t": "[softly] No por sí. No por algo que él hubiera hecho. [curious] Y agregó algo más: después de eso, la ciudad y el santuario serían destruidos. [warmly] Roma destruyó Jerusalén y su templo en el año setenta. El Mesías tenía que venir antes. [softly] Y vino. Siglos después de Daniel, el mismo Gabriel le dio la noticia a María.",
+"pausa": 0.7
+},
+{
+"v": "narrador",
 "t": "[softly] Esa noche, en un huerto llamado Getsemaní, Jesús ora de rodillas. Sabe lo que viene.",
 "pausa": 0.3
 },
@@ -184,7 +199,7 @@
 },
 {
 "v": "narrador",
-"t": "[warmly] Como cordero. [softly] El de Abel. El de la Pascua. Todos apuntaban a él. [curious] ¿Y por qué tenía que morir?",
+"t": "[warmly] Como cordero. [softly] El de Abel. El de la Pascua. Todos apuntaban a él. [curious] Pero si era inocente… ¿por qué tenía que morir?",
 "pausa": 0.25
 },
 {
@@ -195,6 +210,31 @@
 {
 "v": "narrador",
 "t": "[softly] Nuestras rebeliones. Nuestros pecados. [warmly] El castigo era nuestro… y lo llevó él.",
+"pausa": 0.6
+},
+{
+"v": "narrador",
+"t": "[curious] Y mira al lado de quién lo pusieron. Isaías también lo había escrito:",
+"pausa": 0.2
+},
+{
+"v": "isaias",
+"t": "[softly] Fue contado con los pecadores.",
+"pausa": 0.4
+},
+{
+"v": "narrador",
+"t": "[warmly] Lo crucifican entre dos ladrones. Uno de ellos reconoce que merece su castigo, y que Jesús no hizo nada malo. [softly] Ya no puede bajar a hacer buenas obras. No tiene nada para ofrecer. Solo le pide:",
+"pausa": 0.25
+},
+{
+"v": "m5",
+"t": "[sad] [softly] Acuérdate de mí cuando vengas en tu reino.",
+"pausa": 0.4
+},
+{
+"v": "jesus",
+"t": "[warmly] De cierto te digo que hoy estarás conmigo en el paraíso.",
 "pausa": 0.6
 },
 {
@@ -220,7 +260,12 @@
 },
 {
 "v": "narrador",
-"t": "[softly] La obra estaba completa. [warmly] Un soldado le abre el costado con una lanza, y sale sangre y agua. Zacarías ya había escrito lo que Dios dijo:",
+"t": "[softly] La obra estaba completa. [warmly] Al caer la tarde, los soldados les quiebran las piernas a los dos ladrones. Pero cuando llegan a Jesús, ya está muerto… y no le quiebran ni un hueso. [curious] ¿Sabes qué mandaba la ley sobre el cordero de la Pascua? Que no le quebraran ni un hueso.",
+"pausa": 0.5
+},
+{
+"v": "narrador",
+"t": "[warmly] En cambio, un soldado le abre el costado con una lanza, y sale sangre y agua. Zacarías ya había escrito lo que Dios dijo:",
 "pausa": 0.25
 },
 {
@@ -241,7 +286,17 @@
 },
 {
 "v": "narrador",
-"t": "[curious] ¿Terminó ahí? [warmly] No. Jesús ya había dado la señal:",
+"t": "[curious] ¿Terminó ahí? [warmly] Isaías había escrito algo muy extraño sobre el Siervo. Primero muere… y después dice:",
+"pausa": 0.25
+},
+{
+"v": "isaias",
+"t": "[warmly] Cuando haya puesto su vida en expiación por el pecado, verá linaje, vivirá por largos días.",
+"pausa": 0.4
+},
+{
+"v": "narrador",
+"t": "[curious] ¿Cómo va a vivir por largos días alguien que ya murió? [pause] [warmly] Solo hay una manera. Y Jesús ya había dado la señal:",
 "pausa": 0.25
 },
 {
@@ -257,11 +312,26 @@
 {
 "v": "angel",
 "t": "[warmly] [excited] No está aquí, pues ha resucitado, como dijo.",
-"pausa": 0.6
+"pausa": 0.8
 },
 {
 "v": "narrador",
-"t": "[warmly] Vivo. Después se presenta ante sus discípulos, les muestra sus manos y sus pies, y les dice la frase que explica toda esta historia:",
+"t": "[warmly] Ese mismo día, dos discípulos caminan tristes hacia una aldea llamada Emaús. Un desconocido se les acerca y camina con ellos. [softly] Y comenzando desde Moisés, y siguiendo por todos los profetas, les explica lo que las Escrituras decían del Cristo. [curious] El mismo recorrido que acabas de hacer tú.",
+"pausa": 0.4
+},
+{
+"v": "narrador",
+"t": "[softly] Se sientan a la mesa. Él parte el pan… y en ese momento lo reconocen. [amazed] Era Jesús. [warmly] Y se dicen el uno al otro:",
+"pausa": 0.2
+},
+{
+"v": "m1",
+"t": "[amazed] ¿No ardía nuestro corazón en nosotros, mientras nos hablaba en el camino, y cuando nos abría las Escrituras?",
+"pausa": 0.5
+},
+{
+"v": "narrador",
+"t": "[warmly] Esa noche se presenta ante sus discípulos, les muestra sus manos y sus pies, y les dice la frase que explica toda esta historia:",
 "pausa": 0.3
 },
 {
@@ -272,26 +342,61 @@
 {
 "v": "narrador",
 "t": "[softly] La ley. Los profetas. Los salmos. [warmly] Estaba escrito.",
-"pausa": 0.9
-},
-{
-"v": "narrador",
-"t": "[warmly] Y ahora te hablo a ti. Todo esto se escribió para que creas. [softly] Todos hemos pecado, y ninguna buena obra puede borrar eso. Pero la Biblia dice: por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios; no por obras, para que nadie se gloríe.",
-"pausa": 0.45
-},
-{
-"v": "narrador",
-"t": "[warmly] Es un regalo. Y se recibe creyendo: si confesares con tu boca que Jesús es el Señor, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo.",
-"pausa": 0.45
-},
-{
-"v": "narrador",
-"t": "[softly] No te salva repetir una oración. Te salva Cristo. [warmly] Pero si hoy crees en él, puedes decírselo conmigo:",
 "pausa": 0.7
 },
 {
 "v": "narrador",
-"t": "[softly] Señor Jesús… [pause] reconozco que soy pecador. [pause] Creo que moriste por mis pecados… [pause] y que Dios te levantó de los muertos. [pause] No confío en mis obras. Confío solo en ti. [pause] Sé mi Señor y mi Salvador. [pause] Gracias por perdonarme. Amén.",
+"t": "[curious] Pero faltaba uno: Tomás. Y Tomás dijo que, si no veía la señal de los clavos, no iba a creer. [softly] Ocho días después, Jesús se pone delante de él:",
+"pausa": 0.25
+},
+{
+"v": "jesus",
+"t": "[warmly] Pon aquí tu dedo, y mira mis manos… y no seas incrédulo, sino creyente.",
+"pausa": 0.4
+},
+{
+"v": "narrador",
+"t": "[softly] Las manos que David había descrito mil años antes. Y Tomás solo puede decir:",
+"pausa": 0.2
+},
+{
+"v": "m3",
+"t": "[crying] [amazed] ¡Señor mío, y Dios mío!",
+"pausa": 0.6
+},
+{
+"v": "narrador",
+"t": "[warmly] Después apareció a más de quinientos hermanos a la vez. Y cuando Pablo lo escribió, muchos de ellos todavía vivían. [curious] Había testigos a quienes preguntarles.",
+"pausa": 0.8
+},
+{
+"v": "narrador",
+"t": "[warmly] Y ahora te hablo a ti. [softly] La Biblia dice que la paga del pecado es muerte. Merecemos ese castigo. Hay una deuda que pagar… y no tenemos con qué. [pause] Tus obras nunca van a alcanzar para llegar al cielo. Las mías tampoco.",
+"pausa": 0.5
+},
+{
+"v": "narrador",
+"t": "[warmly] Por eso murió Jesús. Escucha cómo lo dice Pedro: Cristo padeció una sola vez por los pecados, el justo por los injustos, para llevarnos a Dios.",
+"pausa": 0.5
+},
+{
+"v": "narrador",
+"t": "[softly] El justo… por los injustos. [pause] [warmly] El Cordero que necesitas es Cristo Jesús. Él tomó tu lugar.",
+"pausa": 0.6
+},
+{
+"v": "narrador",
+"t": "[warmly] Por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios; no por obras, para que nadie se gloríe. [softly] Es un regalo, y se recibe creyendo: si confesares con tu boca que Jesús es el Señor, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo.",
+"pausa": 0.5
+},
+{
+"v": "narrador",
+"t": "[softly] Si hoy crees en él, díselo conmigo:",
+"pausa": 0.7
+},
+{
+"v": "narrador",
+"t": "[softly] Señor Jesús… [pause] soy pecador, y merezco el castigo. [pause] Mis obras no alcanzan. [pause] Creo que tú, el justo, moriste en mi lugar… [pause] y que Dios te levantó de los muertos. [pause] Confío solo en ti. Sé mi Señor y mi Salvador. [pause] Gracias por perdonarme. Amén.",
 "pausa": 0.9
 },
 {
