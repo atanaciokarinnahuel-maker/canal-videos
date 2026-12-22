@@ -1,0 +1,6 @@
+part_*.mp4
+*.mp4
+*.wav
+frames/
+l.txt
+sonido.log

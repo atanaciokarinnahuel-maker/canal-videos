@@ -1,0 +1,303 @@
+{
+"modelo": "eleven_v4",
+"grave": 1.0,
+"voces": {
+"narrador": "t3eeeqhBjrUqcrPvDqUn",
+"dios": "t3eeeqhBjrUqcrPvDqUn",
+"jesus": "BPwS5yO6aXvwg8auqNwS",
+"david": "4XUsiqPDK4UACIM2BILe",
+"isaias": "k0cKCpdFDYiojW6PwPrO",
+"miqueas": "GcxVzkrklctDNSL0D1AO",
+"zacarias": "GcxVzkrklctDNSL0D1AO",
+"sacerdote": "57D8YIbQSuE3REDPO6Vm",
+"angel": "18GZPpJvaVG53Nt3H52N",
+"m1": "18GZPpJvaVG53Nt3H52N",
+"m2": "4XUsiqPDK4UACIM2BILe",
+"m3": "57D8YIbQSuE3REDPO6Vm",
+"m4": "GcxVzkrklctDNSL0D1AO",
+"m5": "k0cKCpdFDYiojW6PwPrO"
+},
+"lineas": [
+{
+"v": "narrador",
+"t": "[curious] Un hombre contó la muerte de Jesús… unos mil años antes de que ocurriera. [warmly] Y empezó por el grito:",
+"pausa": 0.25
+},
+{
+"v": "david",
+"t": "[sad] Dios mío, Dios mío, ¿por qué me has desamparado?",
+"pausa": 0.4
+},
+{
+"v": "narrador",
+"t": "[warmly] Es el Salmo 22, el que dejamos pendiente. [softly] Siglos después, ese mismo grito se oye en el Gólgota. Sale de los labios de Jesús. Y el salmo sigue:",
+"pausa": 0.3
+},
+{
+"v": "david",
+"t": "[sad] Todos los que me ven me escarnecen; estiran la boca, menean la cabeza, diciendo: Se encomendó a Jehová; líbrele él.",
+"pausa": 0.4
+},
+{
+"v": "narrador",
+"t": "[warmly] Frente a la cruz, la gente meneaba la cabeza. Y los principales sacerdotes se burlaban:",
+"pausa": 0.25
+},
+{
+"v": "sacerdote",
+"t": "[mocking] Confió en Dios; líbrele ahora si le quiere.",
+"pausa": 0.35
+},
+{
+"v": "narrador",
+"t": "[curious] Casi las mismas palabras. Se reían de él… y estaban cumpliendo el salmo.",
+"pausa": 0.35
+},
+{
+"v": "david",
+"t": "[softly] Horadaron mis manos y mis pies. [pause] Repartieron entre sí mis vestidos, y sobre mi ropa echaron suertes.",
+"pausa": 0.4
+},
+{
+"v": "narrador",
+"t": "[warmly] Al pie de la cruz, los soldados hacen cuatro partes con su ropa. Pero la túnica no tiene costura… y la sortean. [softly] Repartir, y echar suertes. Las dos cosas. Tal como estaba escrito.",
+"pausa": 0.7
+},
+{
+"v": "narrador",
+"t": "[warmly] Casi tres siglos después de David, Isaías recibe una señal que parecía imposible:",
+"pausa": 0.25
+},
+{
+"v": "isaias",
+"t": "[elderly voice] El Señor mismo os dará señal: He aquí que la virgen concebirá, y dará a luz un hijo, y llamará su nombre Emanuel.",
+"pausa": 0.4
+},
+{
+"v": "narrador",
+"t": "[softly] Emanuel: Dios con nosotros. [warmly] Unos setecientos años más tarde, un ángel visita a una virgen de Nazaret. Se llama María. Y Mateo escribe: todo esto aconteció para que se cumpliese lo dicho por el Señor.",
+"pausa": 0.4
+},
+{
+"v": "narrador",
+"t": "[curious] ¿Y quién era ese niño? Isaías también lo dijo:",
+"pausa": 0.2
+},
+{
+"v": "isaias",
+"t": "[warmly] Porque un niño nos es nacido, hijo nos es dado… y se llamará su nombre Admirable, Consejero, Dios Fuerte, Padre Eterno, Príncipe de Paz.",
+"pausa": 0.4
+},
+{
+"v": "narrador",
+"t": "[amazed] Un niño… llamado Dios Fuerte.",
+"pausa": 0.7
+},
+{
+"v": "narrador",
+"t": "[curious] ¿Y dónde iba a nacer? El profeta Miqueas escribió el nombre del pueblo:",
+"pausa": 0.25
+},
+{
+"v": "miqueas",
+"t": "[elderly voice] Pero tú, Belén Efrata, pequeña para estar entre las familias de Judá, de ti me saldrá el que será Señor en Israel.",
+"pausa": 0.4
+},
+{
+"v": "narrador",
+"t": "[warmly] Había un problema: María y José vivían en Nazaret, a varios días de camino. Entonces el emperador de Roma ordena un censo, y José tiene que viajar… [softly] a Belén. Augusto no obedecía a Miqueas. Pero firmó la orden… y Jesús nació justo ahí.",
+"pausa": 0.7
+},
+{
+"v": "narrador",
+"t": "[warmly] Unos quinientos años antes de Cristo, Zacarías le anuncia a Jerusalén cómo iba a llegar su Rey:",
+"pausa": 0.25
+},
+{
+"v": "zacarias",
+"t": "[excited] Alégrate mucho, hija de Sion… he aquí tu rey vendrá a ti, justo y salvador, humilde, y cabalgando sobre un asno.",
+"pausa": 0.35
+},
+{
+"v": "narrador",
+"t": "[curious] No en un caballo de guerra. En un burro prestado. [warmly] Así entra Jesús en Jerusalén, y la multitud grita:",
+"pausa": 0.15
+},
+{
+"v": [
+"m1",
+"m2",
+"m3",
+"m4",
+"m5"
+],
+"t": "[shouting] [excited] ¡Hosanna al Hijo de David!",
+"pausa": 0.4,
+"efecto": "multitud"
+},
+{
+"v": "narrador",
+"t": "[softly] Días después, en la misma ciudad, el grito fue otro:",
+"pausa": 0.15
+},
+{
+"v": [
+"m1",
+"m2",
+"m3",
+"m4",
+"m5"
+],
+"t": "[shouting] [angry] ¡Crucifícale!",
+"pausa": 0.7,
+"efecto": "multitud"
+},
+{
+"v": "narrador",
+"t": "[warmly] Zacarías escribió hasta el precio: treinta piezas de plata. [softly] Judas cobró… treinta piezas de plata. [curious] Y el profeta vio adónde irían a parar: al templo, y al alfarero. Judas las arrojó en el templo. Y con ellas compraron el campo del alfarero.",
+"pausa": 0.7
+},
+{
+"v": "narrador",
+"t": "[softly] Esa noche, en un huerto llamado Getsemaní, Jesús ora de rodillas. Sabe lo que viene.",
+"pausa": 0.3
+},
+{
+"v": "jesus",
+"t": "[sad] [softly] Padre, si quieres, pasa de mí esta copa; [warmly] pero no se haga mi voluntad, sino la tuya.",
+"pausa": 0.5
+},
+{
+"v": "narrador",
+"t": "[softly] Y era su sudor como grandes gotas de sangre que caían hasta la tierra. [pause] Todavía nadie lo había tocado.",
+"pausa": 0.4
+},
+{
+"v": "narrador",
+"t": "[warmly] Lo arrestan. Le ponen una corona de espinas. Lo acusan… [softly] y él no responde ni una palabra. Isaías lo había escrito:",
+"pausa": 0.25
+},
+{
+"v": "isaias",
+"t": "[sad] Angustiado él, y afligido, no abrió su boca; como cordero fue llevado al matadero.",
+"pausa": 0.4
+},
+{
+"v": "narrador",
+"t": "[warmly] Como cordero. [softly] El de Abel. El de la Pascua. Todos apuntaban a él. [curious] ¿Y por qué tenía que morir?",
+"pausa": 0.25
+},
+{
+"v": "isaias",
+"t": "[sad] Mas él herido fue por nuestras rebeliones, molido por nuestros pecados; el castigo de nuestra paz fue sobre él, y por su llaga fuimos nosotros curados.",
+"pausa": 0.5
+},
+{
+"v": "narrador",
+"t": "[softly] Nuestras rebeliones. Nuestros pecados. [warmly] El castigo era nuestro… y lo llevó él.",
+"pausa": 0.6
+},
+{
+"v": "narrador",
+"t": "[warmly] Por eso Dios podía hacer esta promesa:",
+"pausa": 0.2
+},
+{
+"v": "dios",
+"t": "[deep voice] Si vuestros pecados fueren como la grana, como la nieve serán emblanquecidos.",
+"pausa": 0.4,
+"efecto": "eco"
+},
+{
+"v": "narrador",
+"t": "[softly] De rojo como la sangre… a blanco como la nieve. [pause] Eso se compró en la cruz. Y allí, Jesús dice:",
+"pausa": 0.3
+},
+{
+"v": "jesus",
+"t": "[sad] [warmly] Consumado es.",
+"pausa": 0.7
+},
+{
+"v": "narrador",
+"t": "[softly] La obra estaba completa. [warmly] Un soldado le abre el costado con una lanza, y sale sangre y agua. Zacarías ya había escrito lo que Dios dijo:",
+"pausa": 0.25
+},
+{
+"v": "dios",
+"t": "[deep voice] [sad] Mirarán a mí, a quien traspasaron.",
+"pausa": 0.35,
+"efecto": "eco"
+},
+{
+"v": "narrador",
+"t": "[amazed] Lee otra vez: a mí. [softly] El que habla es Dios… y dice que fue traspasado.",
+"pausa": 0.7
+},
+{
+"v": "narrador",
+"t": "[softly] Un hombre rico, José de Arimatea, lo pone en su sepulcro nuevo. [curious] Isaías también lo dijo: con los ricos fue en su muerte. [softly] Hacen rodar la piedra. Y todo queda en silencio.",
+"pausa": 0.6
+},
+{
+"v": "narrador",
+"t": "[curious] ¿Terminó ahí? [warmly] No. Jesús ya había dado la señal:",
+"pausa": 0.25
+},
+{
+"v": "jesus",
+"t": "[warmly] Como estuvo Jonás en el vientre del gran pez tres días y tres noches, así estará el Hijo del Hombre en el corazón de la tierra tres días y tres noches.",
+"pausa": 0.45
+},
+{
+"v": "narrador",
+"t": "[softly] Muy de mañana, el primer día de la semana, unas mujeres llegan al sepulcro. [curious] La piedra no está en su lugar. Y un ángel les dice:",
+"pausa": 0.3
+},
+{
+"v": "angel",
+"t": "[warmly] [excited] No está aquí, pues ha resucitado, como dijo.",
+"pausa": 0.6
+},
+{
+"v": "narrador",
+"t": "[warmly] Vivo. Después se presenta ante sus discípulos, les muestra sus manos y sus pies, y les dice la frase que explica toda esta historia:",
+"pausa": 0.3
+},
+{
+"v": "jesus",
+"t": "[warmly] Que era necesario que se cumpliese todo lo que está escrito de mí en la ley de Moisés, en los profetas y en los salmos.",
+"pausa": 0.5
+},
+{
+"v": "narrador",
+"t": "[softly] La ley. Los profetas. Los salmos. [warmly] Estaba escrito.",
+"pausa": 0.9
+},
+{
+"v": "narrador",
+"t": "[warmly] Y ahora te hablo a ti. Todo esto se escribió para que creas. [softly] Todos hemos pecado, y ninguna buena obra puede borrar eso. Pero la Biblia dice: por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios; no por obras, para que nadie se gloríe.",
+"pausa": 0.45
+},
+{
+"v": "narrador",
+"t": "[warmly] Es un regalo. Y se recibe creyendo: si confesares con tu boca que Jesús es el Señor, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo.",
+"pausa": 0.45
+},
+{
+"v": "narrador",
+"t": "[softly] No te salva repetir una oración. Te salva Cristo. [warmly] Pero si hoy crees en él, puedes decírselo conmigo:",
+"pausa": 0.7
+},
+{
+"v": "narrador",
+"t": "[softly] Señor Jesús… [pause] reconozco que soy pecador. [pause] Creo que moriste por mis pecados… [pause] y que Dios te levantó de los muertos. [pause] No confío en mis obras. Confío solo en ti. [pause] Sé mi Señor y mi Salvador. [pause] Gracias por perdonarme. Amén.",
+"pausa": 0.9
+},
+{
+"v": "narrador",
+"t": "[warmly] Si hoy creíste en él, cuéntamelo en los comentarios. Empieza a leer el Evangelio de Juan, y busca una iglesia donde se predique la Biblia. [pause] [softly] Estaba escrito… [warmly] y se cumplió.",
+"pausa": 1.2
+}
+]
+}

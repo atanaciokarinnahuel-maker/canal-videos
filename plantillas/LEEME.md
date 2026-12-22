@@ -57,3 +57,13 @@ Se trabaja desde la carpeta del video:
 5. `python3 <plantilla>/revisar.py salida.mp4 words.json`: revisor de ritmo, silencios y volumen. No predice vistas.
 - `motor.js` trae personajes articulados (`abraham`, `isaac`, `juan`, `jesus`; se agregan más en `ROPA`), oveja y carnero, altar, zarza, cruz, tienda, fuego, agua, montes, rayos y subtítulos. Las figuras no tienen rasgos de cara a propósito.
 - Diagnóstico y listas para hacer y publicar: `ideas/2026-12-22-diagnostico-y-guia-de-retencion.md`.
+
+## escultura3d (22 dic 2026): 3D con luz real, horizontal 1920x1080
+
+Figuras esculpidas por código (campos de distancia convertidos en malla), sombras, haces de luz, polvo y sol detrás de la escena. Three.js con Chromium, sin créditos.
+
+- Preparar: `cd plantillas/escultura3d && npm i`
+- Probar cuadros: `node render.js frames <carpeta> 1.5,9` · Renderizar: `node render.js full <carpeta> 0 200` (24 fps; en 4 procesos rinde unos 3 cuadros por segundo: 10 minutos de video son unos 80 minutos de máquina)
+- Sonido: `plantillas/siluetas/sonido.py` desde la carpeta del video (lee info.json y voz.wav)
+- Rinden bien los planos generales, medios y a contraluz. Evitar primerísimos planos de manos y caras.
+- Ejemplo: `fuentes/largo-02-estaba-escrito/muestra/historia.js` y `escenarios.js`
