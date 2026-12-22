@@ -44,11 +44,11 @@ Versículos en Reina-Valera 1960. Reemplaza a la versión de 8 minutos.
 
 **2:55 · Narrador:** No en un caballo de guerra. En un burro prestado. Así entra Jesús en Jerusalén, y la multitud grita:
 
-**3:03 · m1 y m2 y m3 y m4 y m5:** ¡Hosanna al Hijo de David!
+**3:03 · Multitud:** ¡Hosanna al Hijo de David!
 
 **3:06 · Narrador:** Días después, en la misma ciudad, el grito fue otro:
 
-**3:11 · m1 y m2 y m3 y m4 y m5:** ¡Crucifícale!
+**3:11 · Multitud:** ¡Crucifícale!
 
 **3:13 · Narrador:** Zacarías escribió hasta el precio: treinta piezas de plata. Judas cobró… treinta piezas de plata. Y el profeta vio adónde irían a parar: al templo, y al alfarero. Judas las arrojó en el templo. Y con ellas compraron el campo del alfarero.
 
