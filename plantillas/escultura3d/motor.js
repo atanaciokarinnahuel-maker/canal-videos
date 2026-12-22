@@ -21,7 +21,7 @@ export function piedra(color = '#b9a88c', o = {}) {
 }
 export const blanco = g => { const n = g.attributes.position.count; g.setAttribute('color', new THREE.BufferAttribute(new Float32Array(n * 3).fill(1), 3)); return g; };
 export const pieza = (g, m, p = [0, 0, 0], r = [0, 0, 0], s = 1) => { if (!g.attributes.color && m.vertexColors) blanco(g); const o = new THREE.Mesh(g, m); o.position.set(...p); o.rotation.set(...r); o.scale.setScalar(s); o.castShadow = o.receiveShadow = true; return o; };
-export const grupo = (...h) => { const g = new THREE.Group(); g.add(...h.filter(Boolean)); return g; };
+export const grupo = (...h) => { const g = new THREE.Group(); h = h.filter(Boolean); if (h.length) g.add(...h); return g; };
 // ---- escenario
 export function cielo(c) {   // c: {alto, bajo, nube, luz:[x,y,z], brillo, color, cubre}
   const m = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false, uniforms: { uR: { value: texRuido }, t: { value: 0 }, A: { value: new THREE.Color(c.alto) }, B: { value: new THREE.Color(c.bajo) }, N: { value: new THREE.Color(c.nube) }, L: { value: new THREE.Vector3(...c.luz).normalize() }, C: { value: new THREE.Color(c.color ?? '#ffd9a0') }, k: { value: c.brillo ?? 1 }, cu: { value: c.cubre ?? .5 } },
