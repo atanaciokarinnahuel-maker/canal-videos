@@ -4,3 +4,5 @@ part_*.mp4
 frames/
 l.txt
 sonido.log
+frames-vert/
+info-vert.json
