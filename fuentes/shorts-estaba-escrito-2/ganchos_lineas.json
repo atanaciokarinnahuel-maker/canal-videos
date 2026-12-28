@@ -1,0 +1,59 @@
+{
+ "modelo": "eleven_v4",
+ "grave": 1.0,
+ "voces": {
+  "narrador": "t3eeeqhBjrUqcrPvDqUn"
+ },
+ "lineas": [
+  {
+   "v": "narrador",
+   "t": "[curious] ¿Te alcanza con ser buena persona… para ir al cielo?",
+   "pausa": 1.0
+  },
+  {
+   "v": "narrador",
+   "t": "[warmly] Jesús le prometió el paraíso a un ladrón… [softly] que no tenía nada para ofrecer.",
+   "pausa": 1.0
+  },
+  {
+   "v": "narrador",
+   "t": "[curious] Esta crucifixión… no la escribió un testigo.",
+   "pausa": 1.0
+  },
+  {
+   "v": "narrador",
+   "t": "[curious] Si Jesús era inocente… ¿por qué tenía que morir?",
+   "pausa": 1.0
+  },
+  {
+   "v": "narrador",
+   "t": "[curious] Dios dijo que lo traspasarían. ¿Cuándo pasó? [softly] En la cruz…",
+   "pausa": 1.0
+  },
+  {
+   "v": "narrador",
+   "t": "[warmly] Setecientos años antes de la tumba vacía… [softly] esto ya estaba escrito.",
+   "pausa": 1.0
+  },
+  {
+   "v": "narrador",
+   "t": "[curious] El Mesías tenía que morir… y había una fecha límite.",
+   "pausa": 1.0
+  },
+  {
+   "v": "narrador",
+   "t": "[curious] ¿Qué clase de rey… llega montado en un burro?",
+   "pausa": 1.0
+  },
+  {
+   "v": "narrador",
+   "t": "[curious] Un emperador romano ayudó a cumplir una profecía sobre Jesús… [softly] sin saberlo.",
+   "pausa": 1.0
+  },
+  {
+   "v": "narrador",
+   "t": "[amazed] ¿Un niño… llamado Dios Fuerte?",
+   "pausa": 1.0
+  }
+ ]
+}
